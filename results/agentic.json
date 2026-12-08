@@ -1,0 +1,3365 @@
+{
+ "pipeline": "agentic",
+ "generated_at": "2026-12-03T13:31:27+00:00",
+ "n": 40,
+ "llm": "openai:gpt-5.4-mini",
+ "overall": {
+  "recall@1": 0.65,
+  "recall@3": 0.75,
+  "recall@5": 0.8,
+  "recall@10": 0.875,
+  "mrr": 0.7202,
+  "n": 40,
+  "answer_rate": 0.975,
+  "false_refusal_rate": 0.0263,
+  "abstain_accuracy": 1.0,
+  "latency_ms_avg": 24813.6,
+  "latency_ms_p95": 50700.5
+ },
+ "by_type": {
+  "계산형": {
+   "recall@1": 0.6,
+   "recall@3": 0.6,
+   "recall@5": 0.6,
+   "recall@10": 0.6,
+   "mrr": 0.6,
+   "n": 5,
+   "answer_rate": 1.0,
+   "false_refusal_rate": 0.0,
+   "latency_ms_avg": 31695.9,
+   "latency_ms_p95": 50827.8
+  },
+  "메타데이터형": {
+   "recall@1": 1.0,
+   "recall@3": 1.0,
+   "recall@5": 1.0,
+   "recall@10": 1.0,
+   "mrr": 1.0,
+   "n": 5,
+   "answer_rate": 1.0,
+   "false_refusal_rate": 0.0,
+   "latency_ms_avg": 22632.0,
+   "latency_ms_p95": 21031.4
+  },
+  "미답변형": {
+   "recall@1": 0.0,
+   "recall@3": 0.0,
+   "recall@5": 0.5,
+   "recall@10": 1.0,
+   "mrr": 0.2083,
+   "n": 2,
+   "answer_rate": 1.0,
+   "abstain_accuracy": 1.0,
+   "latency_ms_avg": 50154.8,
+   "latency_ms_p95": 49609.1
+  },
+  "복합형": {
+   "recall@1": 0.8,
+   "recall@3": 0.8,
+   "recall@5": 0.8,
+   "recall@10": 1.0,
+   "mrr": 0.8286,
+   "n": 5,
+   "answer_rate": 1.0,
+   "false_refusal_rate": 0.0,
+   "latency_ms_avg": 19364.0,
+   "latency_ms_p95": 19369.3
+  },
+  "상품명조건형": {
+   "recall@1": 0.5,
+   "recall@3": 0.8333,
+   "recall@5": 0.8333,
+   "recall@10": 1.0,
+   "mrr": 0.6667,
+   "n": 6,
+   "answer_rate": 1.0,
+   "false_refusal_rate": 0.0,
+   "latency_ms_avg": 19334.5,
+   "latency_ms_p95": 16628.5
+  },
+  "유사상품비교형": {
+   "recall@1": 1.0,
+   "recall@3": 1.0,
+   "recall@5": 1.0,
+   "recall@10": 1.0,
+   "mrr": 1.0,
+   "n": 3,
+   "answer_rate": 1.0,
+   "false_refusal_rate": 0.0,
+   "latency_ms_avg": 28133.4,
+   "latency_ms_p95": 30492.0
+  },
+  "조항번호형": {
+   "recall@1": 0.5,
+   "recall@3": 0.625,
+   "recall@5": 0.75,
+   "recall@10": 0.75,
+   "mrr": 0.5938,
+   "n": 8,
+   "answer_rate": 0.875,
+   "false_refusal_rate": 0.125,
+   "latency_ms_avg": 24914.6,
+   "latency_ms_p95": 35155.9
+  },
+  "표수치형": {
+   "recall@1": 0.6667,
+   "recall@3": 0.8333,
+   "recall@5": 0.8333,
+   "recall@10": 0.8333,
+   "mrr": 0.75,
+   "n": 6,
+   "answer_rate": 1.0,
+   "false_refusal_rate": 0.0,
+   "latency_ms_avg": 20674.9,
+   "latency_ms_p95": 18370.6
+  }
+ },
+ "rows": [
+  {
+   "id": "S01",
+   "type": "조항번호형",
+   "answerable": true,
+   "n_gold": 2,
+   "n_retrieved": 8,
+   "mrr": 1.0,
+   "latency_ms": 35155.9,
+   "top_chunk": "hanacard_std_2017#제31조#1",
+   "answered": true,
+   "answer": "하나카드 신용카드 개인회원 표준약관 제31조에서의 **일부결제금액이월약정(리볼빙)** 은,  \n회원이 카드이용대금 중 **카드사와 미리 약정한 최소결제비율 이상만 먼저 결제**하고, **남은 금액은 다음 달 결제월로 이월**한 뒤 그 **잔여결제금액과 리볼빙 수수료를 합산하여 납부하는 결제방식**을 말합니다. 또한 약정결제비율은 이용금액의 **10~100% 범위**에서 선택할 수 있고, 최소결제비율은 **10% 이상**으로 신용상태 등에 따라 차등 적용됩니다. [1]\n\n근거상 확인되는 범위는 여기까지이며, 세부 신청·성립, 수수료율, 적용대상 등은 별도 조항에 규정되어 있습니다. [1][2][3][4][5][6]",
+   "grade": "sufficient",
+   "retry_count": 0,
+   "trace": [
+    "preprocess",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "calc",
+    "answer"
+   ],
+   "notices": [
+    "이 답변은 AI가 검색된 문서를 근거로 생성했습니다. 최종 확인은 원문과 상담 창구를 통해 주세요."
+   ],
+   "filters": {
+    "doc_type": "표준약관",
+    "issuer": "하나카드",
+    "product": "신용카드",
+    "generation": null,
+    "effective_on": null,
+    "exclude_synthetic": true
+   },
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 3698,
+     "output_tokens": 248,
+     "input_token_details": {
+      "cache_read": 1792,
+      "audio": 0
+     },
+     "input_tokens": 3450
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 2243,
+     "output_tokens": 225,
+     "total_tokens": 2468,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 2048
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   },
+   "chunk_ids": [
+    "hanacard_std_2017#제31조#1",
+    "hanacard_std_2017#제32조#1",
+    "hanacard_std_2017#제35조#1",
+    "hanacard_std_2017#제33조#1",
+    "hanacard_std_2017#제34조#1",
+    "hanacard_std_2017#제36조#1",
+    "hanacard_std_2017#제38조#1",
+    "hanacard_std_2017#제47조#1"
+   ],
+   "recall@1": 1.0,
+   "recall@3": 1.0,
+   "recall@5": 1.0,
+   "recall@10": 1.0
+  },
+  {
+   "id": "S02",
+   "type": "조항번호형",
+   "answerable": true,
+   "n_gold": 1,
+   "n_retrieved": 8,
+   "mrr": 1.0,
+   "latency_ms": 18420.6,
+   "top_chunk": "abl_cancer_2404#제34조#2",
+   "answered": true,
+   "answer": "ABL 인터넷암보험Ⅲ 약관 제34조에 따르면, 해약환급금은 **산출방법서에 따라 계산**합니다.  \n또한 지급사유가 발생한 경우 계약자가 청구하면 회사는 **청구 접수일로부터 3영업일 이내**에 지급하며, 지급일까지의 이자는 별표5의 “보험금을 지급할 때의 적립이율 계산”에 따릅니다. 다만 질문하신 “무엇에 따라 계산하나요?”에 대한 직접적인 답은 **산출방법서**입니다. [1]",
+   "grade": "sufficient",
+   "retry_count": 0,
+   "trace": [
+    "preprocess",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "calc",
+    "answer"
+   ],
+   "notices": [
+    "이 답변은 AI가 검색된 문서를 근거로 생성했습니다. 최종 확인은 원문과 상담 창구를 통해 주세요.",
+    "필터로 0건이 나와 조건을 완화했습니다.",
+    "이 값은 약관·설명서에 없고 산출방법서 등 비공개 문서에 있습니다. 해당 금융회사 확인이 필요합니다."
+   ],
+   "filters": {
+    "doc_type": "약관",
+    "issuer": "ABL생명",
+    "product": "인터넷암보험",
+    "generation": null,
+    "effective_on": null,
+    "exclude_synthetic": true
+   },
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 2942,
+     "output_tokens": 143,
+     "input_token_details": {
+      "cache_read": 0,
+      "audio": 0
+     },
+     "input_tokens": 2799
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 4236,
+     "output_tokens": 207,
+     "input_token_details": {
+      "cache_read": 0,
+      "audio": 0
+     },
+     "input_tokens": 4029
+    }
+   },
+   "chunk_ids": [
+    "abl_cancer_2404#제34조#2",
+    "abl_cancer_2404#제45조#9",
+    "abl_cancer_2404#제19조#7",
+    "abl_cancer_2404#제19조#9",
+    "abl_cancer_2404#제19조#11",
+    "abl_cancer_2404#제31조#2",
+    "abl_cancer_2404#제20조#7",
+    "abl_cancer_2404#제35조#3"
+   ],
+   "calc": {
+    "abstain_reason": "이 값은 약관·설명서에 없고 산출방법서 등 비공개 문서에 있습니다. 해당 금융회사 확인이 필요합니다."
+   },
+   "recall@1": 1.0,
+   "recall@3": 1.0,
+   "recall@5": 1.0,
+   "recall@10": 1.0
+  },
+  {
+   "id": "S03",
+   "type": "조항번호형",
+   "answerable": true,
+   "n_gold": 2,
+   "n_retrieved": 8,
+   "mrr": 0.25,
+   "latency_ms": 23000.3,
+   "top_chunk": "hana_credit_terms_2013#제7조#1",
+   "answered": true,
+   "answer": "하나은행 **여신거래기본약관(가계용) 제7조 제2항**에 따르면, 은행은 **기한의 이익 상실일 7영업일 전까지** 채무자에게 통지해야 합니다.  \n다만 **7영업일 전까지 통지하지 않은 경우**, 채무자는 **실제 통지가 도달한 날부터 7영업일이 경과한 날**에 기한의 이익을 상실합니다. [4][5]",
+   "grade": "sufficient",
+   "retry_count": 1,
+   "trace": [
+    "preprocess",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "retry",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "calc",
+    "answer"
+   ],
+   "notices": [
+    "이 답변은 AI가 검색된 문서를 근거로 생성했습니다. 최종 확인은 원문과 상담 창구를 통해 주세요."
+   ],
+   "filters": {
+    "doc_type": "약관",
+    "issuer": "하나은행",
+    "product": "여신거래",
+    "generation": null,
+    "effective_on": null,
+    "exclude_synthetic": false
+   },
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 9828,
+     "output_tokens": 522,
+     "input_token_details": {
+      "cache_read": 2816,
+      "audio": 0
+     },
+     "input_tokens": 9306
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 3430,
+     "output_tokens": 115,
+     "total_tokens": 3545,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 3328
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   },
+   "chunk_ids": [
+    "hana_credit_terms_2013#제7조#1",
+    "hana_credit_terms_2024#제7조#3",
+    "hana_credit_terms_2024#제8조#1",
+    "hana_credit_terms_2024#제7조#1",
+    "hana_credit_terms_2024#제7조#2",
+    "hana_credit_terms_2013#제8조#1",
+    "hana_credit_terms_2009#제8조#1",
+    "hana_credit_terms_2009#제7조#1"
+   ],
+   "recall@1": 0.0,
+   "recall@3": 0.0,
+   "recall@5": 1.0,
+   "recall@10": 1.0
+  },
+  {
+   "id": "S04",
+   "type": "조항번호형",
+   "answerable": true,
+   "n_gold": 1,
+   "n_retrieved": 8,
+   "mrr": 0.0,
+   "latency_ms": 14629.4,
+   "top_chunk": "hana_credit_terms_2024#제12조#1",
+   "answered": false,
+   "answer": "문서에서 근거를 찾지 못했습니다. 질문을 조금 더 구체적으로 알려주시거나 상담 창구로 문의해 주세요.",
+   "grade": "none",
+   "retry_count": 0,
+   "trace": [
+    "preprocess",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "abstain"
+   ],
+   "notices": [
+    "필터로 0건이 나와 조건을 완화했습니다."
+   ],
+   "filters": {
+    "doc_type": "약관",
+    "issuer": null,
+    "product": "예금거래",
+    "generation": null,
+    "effective_on": null,
+    "exclude_synthetic": false
+   },
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 2480,
+     "output_tokens": 184,
+     "input_token_details": {
+      "cache_read": 0,
+      "audio": 0
+     },
+     "input_tokens": 2296
+    }
+   },
+   "chunk_ids": [
+    "hana_credit_terms_2024#제12조#1",
+    "abl_cancer_2404#제12조#5",
+    "abl_cancer_2404#제12조#3",
+    "knia_18259#제32조#1",
+    "abl_cancer_2404#제12조#1",
+    "hana_credit_terms_2024#제11조#1",
+    "hana_credit_terms_2009#제7조#2",
+    "abl_cancer_2404#제108조#1"
+   ],
+   "recall@1": 0.0,
+   "recall@3": 0.0,
+   "recall@5": 0.0,
+   "recall@10": 0.0
+  },
+  {
+   "id": "S05",
+   "type": "조항번호형",
+   "answerable": true,
+   "n_gold": 1,
+   "n_retrieved": 8,
+   "mrr": 0.0,
+   "latency_ms": 43130.6,
+   "top_chunk": "hana_credit_terms_2024#제4조의2#1",
+   "answered": true,
+   "answer": "제4조의2에는 **대출계약 철회 기한(며칠 이내인지)**이 직접 적혀 있지 않습니다.  \n다만 해당 조항은 **「금융소비자 보호에 관한 법률」 제46조 및 관련규정이 정하는 바에 따라** 대출계약을 철회할 수 있다고만 규정하고 있습니다. 따라서, 이 근거만으로는 정확한 기한을 확인할 수 없습니다. [1]",
+   "grade": "insufficient",
+   "retry_count": 2,
+   "trace": [
+    "preprocess",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "retry",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "retry",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "calc",
+    "answer"
+   ],
+   "notices": [
+    "이 답변은 AI가 검색된 문서를 근거로 생성했습니다. 최종 확인은 원문과 상담 창구를 통해 주세요.",
+    "필터로 0건이 나와 조건을 완화했습니다.",
+    "필터로 0건이 나와 조건을 완화했습니다.",
+    "필터로 0건이 나와 조건을 완화했습니다.",
+    "필터로 0건이 나와 조건을 완화했습니다.",
+    "관련 조항은 찾았지만 질문에 답하기에는 근거가 부족합니다. 확인된 내용만 안내드립니다."
+   ],
+   "filters": {
+    "doc_type": "약관",
+    "issuer": null,
+    "product": "여신거래",
+    "generation": null,
+    "effective_on": null,
+    "exclude_synthetic": false
+   },
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 12726,
+     "output_tokens": 590,
+     "input_token_details": {
+      "cache_read": 7424,
+      "audio": 0
+     },
+     "input_tokens": 12136
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 2769,
+     "output_tokens": 104,
+     "total_tokens": 2873,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   },
+   "chunk_ids": [
+    "hana_credit_terms_2024#제4조의2#1",
+    "hana_credit_terms_2024#본문#1",
+    "hana_credit_terms_2013#제3조#2",
+    "hana_credit_terms_2024#제7조#2",
+    "hana_credit_terms_2013#제7조#2",
+    "hana_credit_terms_2024#제7조#3",
+    "hana_credit_terms_2024#제3조#2",
+    "hana_credit_terms_2009#제7조#2"
+   ],
+   "recall@1": 0.0,
+   "recall@3": 0.0,
+   "recall@5": 0.0,
+   "recall@10": 0.0
+  },
+  {
+   "id": "S06",
+   "type": "조항번호형",
+   "answerable": true,
+   "n_gold": 2,
+   "n_retrieved": 8,
+   "mrr": 1.0,
+   "latency_ms": 16540.8,
+   "top_chunk": "knia_18259#제7조#2",
+   "answered": true,
+   "answer": "KB 멀티플러스연금보험 약관 제7조에 따르면, **보험증권을 받은 날부터 15일 이내**에 청약을 철회할 수 있습니다.  \n다만 **청약한 날부터 30일이 초과된 경우에는 철회할 수 없습니다.**  \n또한 **진단계약, 보험기간이 1년 미만인 계약, 또는 전문보험계약자가 체결한 계약**은 청약을 철회할 수 없습니다. [1]",
+   "grade": "sufficient",
+   "retry_count": 0,
+   "trace": [
+    "preprocess",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "calc",
+    "answer"
+   ],
+   "notices": [
+    "이 답변은 AI가 검색된 문서를 근거로 생성했습니다. 최종 확인은 원문과 상담 창구를 통해 주세요.",
+    "필터로 0건이 나와 조건을 완화했습니다.",
+    "필터로 0건이 나와 조건을 완화했습니다."
+   ],
+   "filters": {
+    "doc_type": "약관",
+    "issuer": "KB국민카드",
+    "product": "멀티플러스연금보험",
+    "generation": null,
+    "effective_on": null,
+    "exclude_synthetic": false
+   },
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 4620,
+     "output_tokens": 211,
+     "input_token_details": {
+      "cache_read": 2816,
+      "audio": 0
+     },
+     "input_tokens": 4409
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 3233,
+     "output_tokens": 113,
+     "total_tokens": 3346,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 3072
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   },
+   "chunk_ids": [
+    "knia_18259#제7조#2",
+    "sf_silson_2605#제18조#4",
+    "abl_cancer_2404#제18조#4",
+    "abl_cancer_2404#제18조#2",
+    "sf_silson_2605#제20조#3",
+    "sf_silson_2605#제6조#2",
+    "knia_18259#제22조#5",
+    "sf_silson_2605#제6조#18"
+   ],
+   "recall@1": 1.0,
+   "recall@3": 1.0,
+   "recall@5": 1.0,
+   "recall@10": 1.0
+  },
+  {
+   "id": "S07",
+   "type": "조항번호형",
+   "answerable": true,
+   "n_gold": 2,
+   "n_retrieved": 8,
+   "mrr": 0.5,
+   "latency_ms": 16690.1,
+   "top_chunk": "abl_cancer_2404#제35조#2",
+   "answered": true,
+   "answer": "ABL 인터넷암보험Ⅲ 약관 제6조에 따르면, 가입 후 1년 미만에 암 진단이 확정되면 **약정한 암진단급여금의 50%**를 지급합니다.  \n다만 이는 **암 보장개시일 이후**에 “암”으로 진단이 확정된 경우에 해당하며, **최초 1회에 한해** 지급됩니다.  \n보험가입금액 1,000만원 기준 별표에서는 1년 미만 시 **1,000만원**으로 되어 있어, 이 경우 **500만원**이 지급됩니다. [2][6]",
+   "grade": "sufficient",
+   "retry_count": 0,
+   "trace": [
+    "preprocess",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "calc",
+    "answer"
+   ],
+   "notices": [
+    "이 답변은 AI가 검색된 문서를 근거로 생성했습니다. 최종 확인은 원문과 상담 창구를 통해 주세요.",
+    "필터로 0건이 나와 조건을 완화했습니다."
+   ],
+   "filters": {
+    "doc_type": "약관",
+    "issuer": "ABL생명",
+    "product": "인터넷암보험Ⅲ",
+    "generation": null,
+    "effective_on": null,
+    "exclude_synthetic": true
+   },
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 4993,
+     "output_tokens": 184,
+     "input_token_details": {
+      "cache_read": 2816,
+      "audio": 0
+     },
+     "input_tokens": 4809
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 3604,
+     "output_tokens": 139,
+     "total_tokens": 3743,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 3456
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   },
+   "chunk_ids": [
+    "abl_cancer_2404#제35조#2",
+    "abl_cancer_2404#제6조#3",
+    "abl_cancer_2404#제7조#2",
+    "abl_cancer_2404#제45조#3",
+    "abl_cancer_2404#제6조#4",
+    "abl_cancer_2404#제45조#2",
+    "abl_cancer_2404#제7조#3",
+    "abl_cancer_2404#제35조#3"
+   ],
+   "recall@1": 0.0,
+   "recall@3": 1.0,
+   "recall@5": 1.0,
+   "recall@10": 1.0
+  },
+  {
+   "id": "S08",
+   "type": "조항번호형",
+   "answerable": true,
+   "n_gold": 1,
+   "n_retrieved": 8,
+   "mrr": 1.0,
+   "latency_ms": 31749.4,
+   "top_chunk": "law_fcpa_xml#제19조#1",
+   "answered": true,
+   "answer": "금융소비자보호법 제19조 제1항의 설명의무는 **금융상품판매업자등**이 **일반금융소비자**에게 이행해야 합니다.  \n이 의무는 **계약 체결을 권유하는 경우**(금융상품자문업자가 자문에 응하는 경우 포함)와 **일반금융소비자가 설명을 요청하는 경우**에 발생합니다. 즉, 이행 시점은 위 두 경우입니다. [1][5]\n\n보험회사 임직원에 대해서는 같은 내용이 **준용**되며, 이 경우 “금융상품판매업자등”은 “보험회사 임직원”으로 봅니다. [2][3][4]",
+   "grade": "sufficient",
+   "retry_count": 1,
+   "trace": [
+    "preprocess",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "retry",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "calc",
+    "answer"
+   ],
+   "notices": [
+    "이 답변은 AI가 검색된 문서를 근거로 생성했습니다. 최종 확인은 원문과 상담 창구를 통해 주세요."
+   ],
+   "filters": {
+    "doc_type": "법령",
+    "issuer": "법제처",
+    "product": null,
+    "generation": null,
+    "effective_on": null,
+    "exclude_synthetic": true
+   },
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 7603,
+     "output_tokens": 545,
+     "input_token_details": {
+      "cache_read": 3584,
+      "audio": 0
+     },
+     "input_tokens": 7058
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 2342,
+     "output_tokens": 163,
+     "total_tokens": 2505,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 2176
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   },
+   "chunk_ids": [
+    "law_fcpa_xml#제19조#1",
+    "law_fcpa_xml#제101조의2#1",
+    "law_insurance_act_xml#제101조의2#2",
+    "law_insurance_act_xml#제101조의2#1",
+    "law_fcpa_xml#제19조#2",
+    "law_insurance_act_xml#제95조의2#1",
+    "law_fcpa_xml#제1조#2",
+    "law_fcpa_xml#제48조#2"
+   ],
+   "recall@1": 1.0,
+   "recall@3": 1.0,
+   "recall@5": 1.0,
+   "recall@10": 1.0
+  },
+  {
+   "id": "S09",
+   "type": "상품명조건형",
+   "answerable": true,
+   "n_gold": 2,
+   "n_retrieved": 8,
+   "mrr": 1.0,
+   "latency_ms": 16628.5,
+   "top_chunk": "nh_jangbyeong_2026#본문#2",
+   "answered": true,
+   "answer": "아니요. 근거에 따르면 **산업기능요원은 가입대상이 아닙니다.** 가입대상은 현역병, 상근예비역, 의무경찰, 해양의무경찰, 의무소방원, 사회복무요원, 대체복무요원 등으로 적혀 있고, 별도로 **“산업기능요원, 전문연구요원, 공중보건의사…” 등은 가입대상이 아님**이라고 명시되어 있습니다. [1][2]",
+   "grade": "sufficient",
+   "retry_count": 0,
+   "trace": [
+    "preprocess",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "calc",
+    "answer"
+   ],
+   "notices": [
+    "이 답변은 AI가 검색된 문서를 근거로 생성했습니다. 최종 확인은 원문과 상담 창구를 통해 주세요.",
+    "필터로 0건이 나와 조건을 완화했습니다."
+   ],
+   "filters": {
+    "doc_type": null,
+    "issuer": "NH농협은행",
+    "product": "장병내일준비적금",
+    "generation": null,
+    "effective_on": null,
+    "exclude_synthetic": true
+   },
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 5093,
+     "output_tokens": 195,
+     "input_token_details": {
+      "cache_read": 2816,
+      "audio": 0
+     },
+     "input_tokens": 4898
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 3726,
+     "output_tokens": 120,
+     "total_tokens": 3846,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 3584
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   },
+   "chunk_ids": [
+    "nh_jangbyeong_2026#본문#2",
+    "nh_jangbyeong_2026#본문#1",
+    "nh_jangbyeong_2026#본문#5",
+    "nh_jangbyeong_2026#본문#8",
+    "nh_jangbyeong_2026#본문#9",
+    "nh_jangbyeong_2026#본문#10",
+    "nh_jangbyeong_2026#본문#6",
+    "nh_jangbyeong_2026#본문#7"
+   ],
+   "recall@1": 1.0,
+   "recall@3": 1.0,
+   "recall@5": 1.0,
+   "recall@10": 1.0
+  },
+  {
+   "id": "S10",
+   "type": "상품명조건형",
+   "answerable": true,
+   "n_gold": 1,
+   "n_retrieved": 8,
+   "mrr": 1.0,
+   "latency_ms": 16038.7,
+   "top_chunk": "nh_jangbyeong_2026#본문#2",
+   "answered": true,
+   "answer": "장병내일준비적금의 **계약기간은 1개월 이상 24개월 이내(월, 일 단위)**입니다.  \n또한 **은행 합산 월 저축한도는 고객별 월 55만원**이며, 그 범위 내에서 **한 은행의 월 저축한도는 최대 30만원**까지 설정 및 입금할 수 있습니다. [1]",
+   "grade": "sufficient",
+   "retry_count": 0,
+   "trace": [
+    "preprocess",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "calc",
+    "answer"
+   ],
+   "notices": [
+    "이 답변은 AI가 검색된 문서를 근거로 생성했습니다. 최종 확인은 원문과 상담 창구를 통해 주세요.",
+    "필터로 0건이 나와 조건을 완화했습니다."
+   ],
+   "filters": {
+    "doc_type": null,
+    "issuer": null,
+    "product": "장병내일준비적금",
+    "generation": null,
+    "effective_on": null,
+    "exclude_synthetic": false
+   },
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 5101,
+     "output_tokens": 167,
+     "input_token_details": {
+      "cache_read": 2816,
+      "audio": 0
+     },
+     "input_tokens": 4934
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 3764,
+     "output_tokens": 90,
+     "total_tokens": 3854,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 3584
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   },
+   "chunk_ids": [
+    "nh_jangbyeong_2026#본문#2",
+    "nh_jangbyeong_2026#본문#6",
+    "nh_jangbyeong_2026#본문#5",
+    "nh_jangbyeong_2026#본문#1",
+    "nh_jangbyeong_2026#본문#8",
+    "nh_jangbyeong_2026#본문#9",
+    "nh_jangbyeong_2026#본문#3",
+    "shinhan_orakssil_2025#본문#1"
+   ],
+   "recall@1": 1.0,
+   "recall@3": 1.0,
+   "recall@5": 1.0,
+   "recall@10": 1.0
+  },
+  {
+   "id": "S11",
+   "type": "상품명조건형",
+   "answerable": true,
+   "n_gold": 3,
+   "n_retrieved": 7,
+   "mrr": 1.0,
+   "latency_ms": 12101.8,
+   "top_chunk": "shinhan_orakssil_2025#본문#1",
+   "answered": true,
+   "answer": "신한은행 오락실적금의 **계약기간은 최소 50일 ~ 최대 56일**이고, **가입금액은 1천원 이상 10만원 이내**입니다.  \n다만, 문서에는 **매주 1천원 이상 10만원 이내**, **적금 기간 중 최대 80만원 납입 가능**이라고도 기재되어 있어, 가입 시 납입 방식은 주 단위로 운영되는 것으로 보입니다. [1][2]",
+   "grade": "sufficient",
+   "retry_count": 0,
+   "trace": [
+    "preprocess",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "calc",
+    "answer"
+   ],
+   "notices": [
+    "이 답변은 AI가 검색된 문서를 근거로 생성했습니다. 최종 확인은 원문과 상담 창구를 통해 주세요.",
+    "필터로 0건이 나와 조건을 완화했습니다."
+   ],
+   "filters": {
+    "doc_type": null,
+    "issuer": "신한은행",
+    "product": "오락실적금",
+    "generation": null,
+    "effective_on": null,
+    "exclude_synthetic": false
+   },
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 4949,
+     "output_tokens": 158,
+     "input_token_details": {
+      "cache_read": 2816,
+      "audio": 0
+     },
+     "input_tokens": 4791
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 3629,
+     "output_tokens": 111,
+     "total_tokens": 3740,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 3456
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   },
+   "chunk_ids": [
+    "shinhan_orakssil_2025#본문#1",
+    "shinhan_orakssil_2025#본문#6",
+    "shinhan_orakssil_2025#본문#5",
+    "shinhan_orakssil_2025#본문#3",
+    "shinhan_orakssil_2025#본문#2",
+    "shinhan_orakssil_2025#본문#7",
+    "shinhan_orakssil_2025#본문#4"
+   ],
+   "recall@1": 1.0,
+   "recall@3": 1.0,
+   "recall@5": 1.0,
+   "recall@10": 1.0
+  },
+  {
+   "id": "S12",
+   "type": "상품명조건형",
+   "answerable": true,
+   "n_gold": 2,
+   "n_retrieved": 8,
+   "mrr": 0.3333333333333333,
+   "latency_ms": 15089.9,
+   "top_chunk": "kakao_deposit_2026_pdf#본문#1",
+   "answered": true,
+   "answer": "카카오뱅크 정기예금의 최소 가입(납입)금액은 **100만원 이상**입니다. 기준일은 **2026.07.03. 현재**입니다. [1][2][3]",
+   "grade": "sufficient",
+   "retry_count": 0,
+   "trace": [
+    "preprocess",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "calc",
+    "answer"
+   ],
+   "notices": [
+    "이 답변은 AI가 검색된 문서를 근거로 생성했습니다. 최종 확인은 원문과 상담 창구를 통해 주세요.",
+    "이 값은 약관·설명서에 없고 산출방법서 등 비공개 문서에 있습니다. 해당 금융회사 확인이 필요합니다."
+   ],
+   "filters": {
+    "doc_type": null,
+    "issuer": "카카오뱅크",
+    "product": "정기예금",
+    "generation": null,
+    "effective_on": "latest",
+    "exclude_synthetic": true
+   },
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 4048,
+     "output_tokens": 148,
+     "input_token_details": {
+      "cache_read": 0,
+      "audio": 0
+     },
+     "input_tokens": 3900
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 6354,
+     "output_tokens": 97,
+     "input_token_details": {
+      "cache_read": 0,
+      "audio": 0
+     },
+     "input_tokens": 6257
+    }
+   },
+   "chunk_ids": [
+    "kakao_deposit_2026_pdf#본문#1",
+    "kakao_deposit_2026_txt#본문#2",
+    "kakao_deposit_2026_txt#본문#5",
+    "kakao_deposit_2026_pdf#본문#2",
+    "kakao_deposit_2026_txt#본문#4",
+    "kakao_deposit_2026_txt#본문#1",
+    "kakao_deposit_terms_2024#제1조#1",
+    "kakao_deposit_terms_2024#제6조#1"
+   ],
+   "calc": {
+    "abstain_reason": "이 값은 약관·설명서에 없고 산출방법서 등 비공개 문서에 있습니다. 해당 금융회사 확인이 필요합니다."
+   },
+   "recall@1": 0.0,
+   "recall@3": 1.0,
+   "recall@5": 1.0,
+   "recall@10": 1.0
+  },
+  {
+   "id": "S13",
+   "type": "상품명조건형",
+   "answerable": true,
+   "n_gold": 1,
+   "n_retrieved": 8,
+   "mrr": 0.5,
+   "latency_ms": 9139.6,
+   "top_chunk": "kakao_deposit_terms_2024#제1조#1",
+   "answered": true,
+   "answer": "카카오뱅크 정기예금 특약상 가입대상은 **만 14세 이상의 실명의 개인**입니다. [2]",
+   "grade": "sufficient",
+   "retry_count": 0,
+   "trace": [
+    "preprocess",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "calc",
+    "answer"
+   ],
+   "notices": [
+    "이 답변은 AI가 검색된 문서를 근거로 생성했습니다. 최종 확인은 원문과 상담 창구를 통해 주세요."
+   ],
+   "filters": {
+    "doc_type": "특약",
+    "issuer": "카카오뱅크",
+    "product": "정기예금",
+    "generation": null,
+    "effective_on": null,
+    "exclude_synthetic": true
+   },
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 2171,
+     "output_tokens": 153,
+     "input_token_details": {
+      "cache_read": 0,
+      "audio": 0
+     },
+     "input_tokens": 2018
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 852,
+     "output_tokens": 35,
+     "total_tokens": 887,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   },
+   "chunk_ids": [
+    "kakao_deposit_terms_2024#제1조#1",
+    "kakao_deposit_terms_2024#제3조#1",
+    "kakao_deposit_terms_2024#제1조#5",
+    "kakao_deposit_terms_2024#제7조#1",
+    "kakao_deposit_terms_2024#제13조#1",
+    "kakao_deposit_terms_2024#제6조#1",
+    "kakao_deposit_terms_2024#제4조#1",
+    "kakao_deposit_terms_2024#제2조#1"
+   ],
+   "recall@1": 0.0,
+   "recall@3": 1.0,
+   "recall@5": 1.0,
+   "recall@10": 1.0
+  },
+  {
+   "id": "S14",
+   "type": "상품명조건형",
+   "answerable": true,
+   "n_gold": 1,
+   "n_retrieved": 8,
+   "mrr": 0.16666666666666666,
+   "latency_ms": 47008.6,
+   "top_chunk": "im_household_2025#본문#2",
+   "answered": true,
+   "answer": "iM뱅크 가계대출은 **최초 대출취급일로부터 3년까지** 중도상환수수료가 적용된다고 되어 있습니다. 따라서 **만기까지 얼마 남았을 때 면제되는지**는 근거에 명확히 나오지 않습니다. 다만, **계약 체결 후 3년 이내 조기상환 시 중도상환수수료가 발생할 수 있고**, **양 계약의 유지기간을 합하여 3년이 경과한 후 해지할 경우 면제**된다는 내용은 확인됩니다. [4][3]\n\n즉, 근거상 확인되는 면제 기준은 **“최초 대출취급일로부터 3년 경과”**이며, **만기 잔여기간 기준의 별도 면제 조건은 확인되지 않습니다.** [4][3]",
+   "grade": "insufficient",
+   "retry_count": 2,
+   "trace": [
+    "preprocess",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "retry",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "retry",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "calc",
+    "answer"
+   ],
+   "notices": [
+    "이 답변은 AI가 검색된 문서를 근거로 생성했습니다. 최종 확인은 원문과 상담 창구를 통해 주세요.",
+    "질문에 값이 없어(amount, fee_rate_pct) 계산하지 않았습니다. 금액과 기간을 알려주시면 계산해 드립니다.",
+    "관련 조항은 찾았지만 질문에 답하기에는 근거가 부족합니다. 확인된 내용만 안내드립니다."
+   ],
+   "filters": {
+    "doc_type": null,
+    "issuer": "iM뱅크",
+    "product": "가계대출",
+    "generation": null,
+    "effective_on": null,
+    "exclude_synthetic": true
+   },
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 15277,
+     "output_tokens": 598,
+     "input_token_details": {
+      "cache_read": 8448,
+      "audio": 0
+     },
+     "input_tokens": 14679
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 8509,
+     "output_tokens": 314,
+     "input_token_details": {
+      "cache_read": 7936,
+      "audio": 0
+     },
+     "input_tokens": 8195
+    }
+   },
+   "chunk_ids": [
+    "im_household_2025#본문#2",
+    "im_household_2025#본문#10",
+    "im_household_2025#본문#21",
+    "im_household_2025#본문#4",
+    "im_household_2025#본문#1",
+    "im_household_2025#본문#3",
+    "im_household_2025#본문#19",
+    "im_household_2025#본문#9"
+   ],
+   "calc": {
+    "abstain_reason": "질문에 값이 없어(amount, fee_rate_pct) 계산하지 않았습니다. 금액과 기간을 알려주시면 계산해 드립니다."
+   },
+   "recall@1": 0.0,
+   "recall@3": 0.0,
+   "recall@5": 0.0,
+   "recall@10": 1.0
+  },
+  {
+   "id": "S15",
+   "type": "메타데이터형",
+   "answerable": true,
+   "n_gold": 1,
+   "n_retrieved": 8,
+   "mrr": 1.0,
+   "latency_ms": 47269.5,
+   "top_chunk": "hana_credit_terms_2013#제7조#1",
+   "answered": true,
+   "answer": "2013년 7월 1일 시행 하나은행 여신거래기본약관(가계용) 기준으로, **기한의 이익 상실 사전 통지는 3영업일 전까지**였습니다.  \n다만 이는 **제7조 제2항의 이자 지급 지체, 분할상환금/분할상환원리금 지체**에 해당하는 경우입니다. 이 경우 은행이 3영업일 전까지 통지하지 않으면, 실제 통지가 도달한 날부터 3영업일이 경과한 날에 기한의 이익을 상실합니다. [1]",
+   "grade": "sufficient",
+   "retry_count": 2,
+   "trace": [
+    "preprocess",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "retry",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "retry",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "calc",
+    "answer"
+   ],
+   "notices": [
+    "이 답변은 AI가 검색된 문서를 근거로 생성했습니다. 최종 확인은 원문과 상담 창구를 통해 주세요."
+   ],
+   "filters": {
+    "doc_type": "약관",
+    "issuer": "하나은행",
+    "product": "여신거래",
+    "generation": null,
+    "effective_on": "2013-07-01",
+    "exclude_synthetic": false
+   },
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 15417,
+     "output_tokens": 945,
+     "input_token_details": {
+      "cache_read": 8448,
+      "audio": 0
+     },
+     "input_tokens": 14472
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 3605,
+     "output_tokens": 143,
+     "total_tokens": 3748,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 3456
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   },
+   "chunk_ids": [
+    "hana_credit_terms_2013#제7조#1",
+    "hana_credit_terms_2013#제7조#2",
+    "hana_credit_terms_2009#제7조#1",
+    "hana_credit_terms_2013#제8조#1",
+    "hana_credit_terms_2009#제8조#1",
+    "hana_credit_terms_2009#제7조#2",
+    "hana_credit_terms_2013#제20조#1",
+    "hana_credit_terms_2013#본문#1"
+   ],
+   "recall@1": 1.0,
+   "recall@3": 1.0,
+   "recall@5": 1.0,
+   "recall@10": 1.0
+  },
+  {
+   "id": "S16",
+   "type": "메타데이터형",
+   "answerable": true,
+   "n_gold": 2,
+   "n_retrieved": 8,
+   "mrr": 1.0,
+   "latency_ms": 17001.8,
+   "top_chunk": "hana_credit_terms_2013#제7조#1",
+   "answered": true,
+   "answer": "2024.10.17 판의 제7조 제1항에는 있고, 2013.7.1 판에는 없는 사유는 다음 2가지입니다.\n\n1. **개인회생절차 또는 파산절차의 신청이 있는 때**\n2. **도피 기타의 사유로 지급을 정지한 것으로 인정된 때**\n\n2013.7.1 판의 제1항에는 위 2가지가 없고, 2024.10.17 판의 제1항에만 포함되어 있습니다. [1][2]",
+   "grade": "sufficient",
+   "retry_count": 0,
+   "trace": [
+    "preprocess",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "calc",
+    "answer"
+   ],
+   "notices": [
+    "이 답변은 AI가 검색된 문서를 근거로 생성했습니다. 최종 확인은 원문과 상담 창구를 통해 주세요."
+   ],
+   "filters": {
+    "doc_type": "약관",
+    "issuer": "하나은행",
+    "product": "여신거래",
+    "generation": null,
+    "effective_on": "2024-10-17",
+    "exclude_synthetic": false
+   },
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 5459,
+     "output_tokens": 363,
+     "input_token_details": {
+      "cache_read": 3840,
+      "audio": 0
+     },
+     "input_tokens": 5096
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 3859,
+     "output_tokens": 122,
+     "total_tokens": 3981,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 3712
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   },
+   "chunk_ids": [
+    "hana_credit_terms_2013#제7조#1",
+    "hana_credit_terms_2024#제7조#1",
+    "hana_credit_terms_2009#제7조#1",
+    "hana_credit_terms_2024#제7조#3",
+    "hana_credit_terms_2013#제7조#2",
+    "hana_credit_terms_2024#제8조#1",
+    "hana_credit_terms_2024#본문#1",
+    "hana_credit_terms_2009#제7조#2"
+   ],
+   "recall@1": 1.0,
+   "recall@3": 1.0,
+   "recall@5": 1.0,
+   "recall@10": 1.0
+  },
+  {
+   "id": "S17",
+   "type": "메타데이터형",
+   "answerable": true,
+   "n_gold": 1,
+   "n_retrieved": 8,
+   "mrr": 1.0,
+   "latency_ms": 10448.9,
+   "top_chunk": "kakao_deposit_terms_2024#제5조#1",
+   "answered": true,
+   "answer": "카카오뱅크 정기예금 특약에서 정한 계약기간 범위는 **1개월 이상 3년 이하**입니다. 또한 **월 단위 또는 일 단위**로 정할 수 있습니다. [1]",
+   "grade": "sufficient",
+   "retry_count": 0,
+   "trace": [
+    "preprocess",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "calc",
+    "answer"
+   ],
+   "notices": [
+    "이 답변은 AI가 검색된 문서를 근거로 생성했습니다. 최종 확인은 원문과 상담 창구를 통해 주세요."
+   ],
+   "filters": {
+    "doc_type": "특약",
+    "issuer": "카카오뱅크",
+    "product": "정기예금",
+    "generation": null,
+    "effective_on": "latest",
+    "exclude_synthetic": true
+   },
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 2376,
+     "output_tokens": 156,
+     "input_token_details": {
+      "cache_read": 0,
+      "audio": 0
+     },
+     "input_tokens": 2220
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 1042,
+     "output_tokens": 53,
+     "total_tokens": 1095,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   },
+   "chunk_ids": [
+    "kakao_deposit_terms_2024#제5조#1",
+    "kakao_deposit_terms_2024#제1조#1",
+    "kakao_deposit_terms_2024#제7조#1",
+    "kakao_deposit_terms_2024#제1조#5",
+    "kakao_deposit_terms_2024#제9조#1",
+    "kakao_deposit_terms_2024#제6조#1",
+    "kakao_deposit_terms_2024#제10조#1",
+    "kakao_deposit_terms_2024#제8조#1"
+   ],
+   "recall@1": 1.0,
+   "recall@3": 1.0,
+   "recall@5": 1.0,
+   "recall@10": 1.0
+  },
+  {
+   "id": "S18",
+   "type": "메타데이터형",
+   "answerable": true,
+   "n_gold": 3,
+   "n_retrieved": 8,
+   "mrr": 1.0,
+   "latency_ms": 21031.4,
+   "top_chunk": "kbstar_deposit_2021#본문#1",
+   "answered": true,
+   "answer": "KB Star 정기예금 핵심설명서(2021.03) 기준 **만기 후 1개월 이내 이율은 기본이율의 50%**입니다.  \n다만 **기준일(2021.03.24) 현재 세전**이며, **기본이율은 신규가입일 당시 영업점에 고시된 계약기간별 이율(우대이율 제외)**을 뜻합니다. [2][3]\n\n문서를 근거로 답할 때 주의할 점은 다음과 같습니다.\n\n1. **만기후 1개월 이내 이율은 고정 숫자가 아니라 “기본이율 × 50%”**로 계산됩니다. 그래서 실제 수치는 가입 시점의 기본이율을 알아야 합니다. [2][3]  \n2. **세전 기준**입니다. 세후 수익률로 바로 해석하면 안 됩니다. [2][3]  \n3. **기준일이 2021.03.24**이므로, 다른 시점의 금리와 혼동하면 안 됩니다. [1][3]  \n4. **이율은 소수점 둘째 자리까지 표시**하고, **소수점 셋째 자리에서 절사**합니다. [2][3]  \n5. 이 문서에는 **“만기후 1개월 이내” 구간의 계산 규칙만 제시**되어 있으므로, 실제 적용은 가입 당시 고시금리와 계약조건을 함께 확인해야 합니다. [2][3]\n\n확인된 범위만 답하면, 이 문서만으로는 **만기 후 1개월 이내의 “최종 숫자 금리”를 단정할 수는 없고**, **기본이율의 50%**라고만 말할 수 있습니다. [2][3]",
+   "grade": "sufficient",
+   "retry_count": 0,
+   "trace": [
+    "preprocess",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "calc",
+    "answer"
+   ],
+   "notices": [
+    "이 답변은 AI가 검색된 문서를 근거로 생성했습니다. 최종 확인은 원문과 상담 창구를 통해 주세요.",
+    "필터로 0건이 나와 조건을 완화했습니다.",
+    "필터로 0건이 나와 조건을 완화했습니다.",
+    "필터로 0건이 나와 조건을 완화했습니다.",
+    "근거 문서의 심의필 유효기간이 지났습니다(2023-02-01). 현행 조건은 다를 수 있습니다."
+   ],
+   "filters": {
+    "doc_type": "상품설명서",
+    "issuer": "KB국민카드",
+    "product": "정기예금",
+    "generation": null,
+    "effective_on": "2021-03-31",
+    "exclude_synthetic": true
+   },
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 5187,
+     "output_tokens": 279,
+     "input_token_details": {
+      "cache_read": 0,
+      "audio": 0
+     },
+     "input_tokens": 4908
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 3694,
+     "output_tokens": 395,
+     "total_tokens": 4089,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   },
+   "chunk_ids": [
+    "kbstar_deposit_2021#본문#1",
+    "kbstar_deposit_2021#본문#5",
+    "kbstar_deposit_2021#본문#4",
+    "kbstar_deposit_2021#본문#3",
+    "shinhan_orakssil_2025#본문#3",
+    "kbstar_deposit_2021#본문#2",
+    "woorisb_rotating_html#본문#3",
+    "shinhan_orakssil_2025#본문#7"
+   ],
+   "recall@1": 1.0,
+   "recall@3": 1.0,
+   "recall@5": 1.0,
+   "recall@10": 1.0
+  },
+  {
+   "id": "S19",
+   "type": "메타데이터형",
+   "answerable": true,
+   "n_gold": 2,
+   "n_retrieved": 8,
+   "mrr": 1.0,
+   "latency_ms": 17408.5,
+   "top_chunk": "kakao_deposit_special_2019#본문#2",
+   "answered": true,
+   "answer": "카카오뱅크 특별판매 정기예금 상품설명서(2019.07)의 준법감시인 심의필 번호는 **19-251**이고, 유효기간은 **2019.07.15~2020.07.14**입니다. [1]",
+   "grade": "sufficient",
+   "retry_count": 0,
+   "trace": [
+    "preprocess",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "calc",
+    "answer"
+   ],
+   "notices": [
+    "이 답변은 AI가 검색된 문서를 근거로 생성했습니다. 최종 확인은 원문과 상담 창구를 통해 주세요.",
+    "필터로 0건이 나와 조건을 완화했습니다.",
+    "필터로 0건이 나와 조건을 완화했습니다."
+   ],
+   "filters": {
+    "doc_type": "상품설명서",
+    "issuer": "카카오뱅크",
+    "product": "정기예금",
+    "generation": null,
+    "effective_on": "2019-07-01",
+    "exclude_synthetic": false
+   },
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 4645,
+     "output_tokens": 222,
+     "input_token_details": {
+      "cache_read": 0,
+      "audio": 0
+     },
+     "input_tokens": 4423
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 3225,
+     "output_tokens": 66,
+     "total_tokens": 3291,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   },
+   "chunk_ids": [
+    "kakao_deposit_special_2019#본문#2",
+    "kakao_deposit_2026_pdf#본문#2",
+    "kakao_deposit_2026_txt#본문#4",
+    "kakao_deposit_2026_txt#본문#1",
+    "kakao_deposit_special_2019#본문#1",
+    "kakao_deposit_2026_pdf#본문#1",
+    "kakao_deposit_2026_txt#본문#12",
+    "kakao_deposit_2026_txt#본문#5"
+   ],
+   "recall@1": 1.0,
+   "recall@3": 1.0,
+   "recall@5": 1.0,
+   "recall@10": 1.0
+  },
+  {
+   "id": "S20",
+   "type": "표수치형",
+   "answerable": true,
+   "n_gold": 2,
+   "n_retrieved": 8,
+   "mrr": 1.0,
+   "latency_ms": 47412.5,
+   "top_chunk": "im_household_2025#본문#4",
+   "answered": true,
+   "answer": "대출금액 **1억 5천만원(1억원 초과~10억원 이하, 기준일: 설명서 인지세 표 기준)**일 때,\n\n- **인지세:** **15만원**\n- **고객 부담분:** **7만 5천원**\n\n입니다. [1]",
+   "grade": "insufficient",
+   "retry_count": 2,
+   "trace": [
+    "preprocess",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "retry",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "retry",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "calc",
+    "answer"
+   ],
+   "notices": [
+    "이 답변은 AI가 검색된 문서를 근거로 생성했습니다. 최종 확인은 원문과 상담 창구를 통해 주세요.",
+    "관련 조항은 찾았지만 질문에 답하기에는 근거가 부족합니다. 확인된 내용만 안내드립니다."
+   ],
+   "filters": {
+    "doc_type": "상품설명서",
+    "issuer": "iM뱅크",
+    "product": "가계대출",
+    "generation": null,
+    "effective_on": null,
+    "exclude_synthetic": false
+   },
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 15195,
+     "output_tokens": 756,
+     "input_token_details": {
+      "cache_read": 2816,
+      "audio": 0
+     },
+     "input_tokens": 14439
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 3557,
+     "output_tokens": 67,
+     "total_tokens": 3624,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 3456
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   },
+   "chunk_ids": [
+    "im_household_2025#본문#4",
+    "im_household_2025#본문#1",
+    "im_household_2025#본문#5",
+    "im_household_2025#본문#3",
+    "im_household_2025#본문#2",
+    "im_household_2025#본문#21",
+    "im_household_2025#본문#10",
+    "im_household_2025#본문#22"
+   ],
+   "recall@1": 1.0,
+   "recall@3": 1.0,
+   "recall@5": 1.0,
+   "recall@10": 1.0
+  },
+  {
+   "id": "S21",
+   "type": "표수치형",
+   "answerable": true,
+   "n_gold": 2,
+   "n_retrieved": 6,
+   "mrr": 1.0,
+   "latency_ms": 11526.5,
+   "top_chunk": "kbstar_deposit_2021#본문#4",
+   "answered": true,
+   "answer": "KB Star 정기예금을 **6개월 이상 8개월 미만** 예치 후 중도해지하면, 중도해지이율 산식은 다음과 같습니다.\n\n- **중도해지이율 산식:**  \n  **기본이율 × 60% × 경과월수 / 계약월수**\n- **최저금리:**  \n  **연 0.2%**  \n  *(단위: 연 %, 기준일: 2021.03.24 세전)*\n\n또한, 경과월수는 **입금일 다음날부터 해지월 입금해당일까지의 월수**이며, **1개월 미만은 절상**입니다. 계약월수는 **신규일 다음날부터 만기월 신규해당일까지의 월수**이며, **1개월 미만은 절상**입니다. [1]",
+   "grade": "sufficient",
+   "retry_count": 0,
+   "trace": [
+    "preprocess",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "calc",
+    "answer"
+   ],
+   "notices": [
+    "이 답변은 AI가 검색된 문서를 근거로 생성했습니다. 최종 확인은 원문과 상담 창구를 통해 주세요.",
+    "근거 문서의 심의필 유효기간이 지났습니다(2023-02-01). 현행 조건은 다를 수 있습니다."
+   ],
+   "filters": {
+    "doc_type": null,
+    "issuer": "KB국민은행",
+    "product": "정기예금",
+    "generation": null,
+    "effective_on": null,
+    "exclude_synthetic": false
+   },
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 5037,
+     "output_tokens": 186,
+     "input_token_details": {
+      "cache_read": 0,
+      "audio": 0
+     },
+     "input_tokens": 4851
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 3653,
+     "output_tokens": 190,
+     "total_tokens": 3843,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 2688
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   },
+   "chunk_ids": [
+    "kbstar_deposit_2021#본문#4",
+    "kbstar_deposit_2021#본문#1",
+    "kbstar_deposit_2021#본문#5",
+    "kbstar_deposit_2021#본문#3",
+    "kbstar_deposit_2021#본문#2",
+    "kbstar_deposit_2021#본문#6"
+   ],
+   "recall@1": 1.0,
+   "recall@3": 1.0,
+   "recall@5": 1.0,
+   "recall@10": 1.0
+  },
+  {
+   "id": "S22",
+   "type": "표수치형",
+   "answerable": true,
+   "n_gold": 1,
+   "n_retrieved": 8,
+   "mrr": 0.5,
+   "latency_ms": 18181.3,
+   "top_chunk": "kbcard_rates_html#본문#13",
+   "answered": true,
+   "answer": "KB국민카드 상품공시실 기준 **장기카드대출(카드론) 수수료율 범위는 5.90%~19.95%**입니다.  \n기준일은 **2026.02.03**입니다. 다만, 같은 공시 자료의 다른 구간에서는 **신용점수별 평균수수료율**이 **11.60%~18.42%**로 표시되어 있어, 질문하신 “수수료율 범위”가 상품별 전체 공시 범위를 뜻하는지, 신용점수별 평균수수료율을 뜻하는지에 따라 보이는 값이 다를 수 있습니다. 확인된 범위는 위와 같습니다. [2][1]",
+   "grade": "sufficient",
+   "retry_count": 0,
+   "trace": [
+    "preprocess",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "calc",
+    "answer"
+   ],
+   "notices": [
+    "이 답변은 AI가 검색된 문서를 근거로 생성했습니다. 최종 확인은 원문과 상담 창구를 통해 주세요.",
+    "필터로 0건이 나와 조건을 완화했습니다.",
+    "이 값은 약관·설명서에 없고 산출방법서 등 비공개 문서에 있습니다. 해당 금융회사 확인이 필요합니다."
+   ],
+   "filters": {
+    "doc_type": "공시",
+    "issuer": "KB국민카드",
+    "product": "장기카드대출(카드론)",
+    "generation": null,
+    "effective_on": "latest",
+    "exclude_synthetic": true
+   },
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 5529,
+     "output_tokens": 206,
+     "input_token_details": {
+      "cache_read": 0,
+      "audio": 0
+     },
+     "input_tokens": 5323
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 9289,
+     "output_tokens": 222,
+     "input_token_details": {
+      "cache_read": 8704,
+      "audio": 0
+     },
+     "input_tokens": 9067
+    }
+   },
+   "chunk_ids": [
+    "kbcard_rates_html#본문#13",
+    "kbcard_rates_html#본문#1",
+    "kbcard_rates_html#본문#11",
+    "kbcard_rates_html#본문#12",
+    "kbcard_rates_html#본문#10",
+    "kbcard_rates_html#본문#6",
+    "kbcard_rates_html#본문#14",
+    "kbcard_rates_html#본문#4"
+   ],
+   "calc": {
+    "abstain_reason": "이 값은 약관·설명서에 없고 산출방법서 등 비공개 문서에 있습니다. 해당 금융회사 확인이 필요합니다."
+   },
+   "recall@1": 0.0,
+   "recall@3": 1.0,
+   "recall@5": 1.0,
+   "recall@10": 1.0
+  },
+  {
+   "id": "S23",
+   "type": "표수치형",
+   "answerable": true,
+   "n_gold": 1,
+   "n_retrieved": 5,
+   "mrr": 1.0,
+   "latency_ms": 11590.1,
+   "top_chunk": "woorisb_rotating_html#본문#3",
+   "answered": true,
+   "answer": "우리금융저축은행 회전정기예금은 **3개월 이상 ~ 6개월 미만 예치 후 중도해지 시 약정이율의 55%**가 적용됩니다. 기준은 **세전, 연이율**입니다. 다만 실제 적용 이율의 절대값은 상품의 **약정이율**에 따라 달라집니다. [1][4]",
+   "grade": "sufficient",
+   "retry_count": 0,
+   "trace": [
+    "preprocess",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "calc",
+    "answer"
+   ],
+   "notices": [
+    "이 답변은 AI가 검색된 문서를 근거로 생성했습니다. 최종 확인은 원문과 상담 창구를 통해 주세요.",
+    "필터로 0건이 나와 조건을 완화했습니다."
+   ],
+   "filters": {
+    "doc_type": null,
+    "issuer": "우리금융저축은행",
+    "product": "회전정기예금",
+    "generation": null,
+    "effective_on": null,
+    "exclude_synthetic": false
+   },
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 4689,
+     "output_tokens": 190,
+     "input_token_details": {
+      "cache_read": 0,
+      "audio": 0
+     },
+     "input_tokens": 4499
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 3309,
+     "output_tokens": 90,
+     "total_tokens": 3399,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 3200
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   },
+   "chunk_ids": [
+    "woorisb_rotating_html#본문#3",
+    "woorisb_rotating_html#본문#1",
+    "woorisb_rotating_html#본문#2",
+    "woorisb_rotating_html#본문#5",
+    "woorisb_rotating_html#본문#4"
+   ],
+   "recall@1": 1.0,
+   "recall@3": 1.0,
+   "recall@5": 1.0,
+   "recall@10": 1.0
+  },
+  {
+   "id": "S24",
+   "type": "표수치형",
+   "answerable": true,
+   "n_gold": 3,
+   "n_retrieved": 8,
+   "mrr": 0.0,
+   "latency_ms": 16968.4,
+   "top_chunk": "kbcard_overseas_html#본문#19",
+   "answered": true,
+   "answer": "KB국민카드 해외이용 시 **아멕스(Amex) 브랜드의 국제브랜드 수수료율은 1.4%**입니다.  \n근거 표에서는 **신용카드 가맹점이용 및 단기카드대출(현금서비스)**에 대해 아멕스 **1.4%**로 기재되어 있습니다. 기준일은 별도 명시되지 않았습니다. [1]",
+   "grade": "sufficient",
+   "retry_count": 0,
+   "trace": [
+    "preprocess",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "calc",
+    "answer"
+   ],
+   "notices": [
+    "이 답변은 AI가 검색된 문서를 근거로 생성했습니다. 최종 확인은 원문과 상담 창구를 통해 주세요.",
+    "질문에 값이 없어(service_fee_pct, tt_rate, usd) 계산하지 않았습니다. 금액과 기간을 알려주시면 계산해 드립니다."
+   ],
+   "filters": {
+    "doc_type": null,
+    "issuer": "KB국민카드",
+    "product": "신용카드",
+    "generation": null,
+    "effective_on": null,
+    "exclude_synthetic": true
+   },
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 5360,
+     "output_tokens": 138,
+     "input_token_details": {
+      "cache_read": 0,
+      "audio": 0
+     },
+     "input_tokens": 5222
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 9049,
+     "output_tokens": 164,
+     "input_token_details": {
+      "cache_read": 8576,
+      "audio": 0
+     },
+     "input_tokens": 8885
+    }
+   },
+   "chunk_ids": [
+    "kbcard_overseas_html#본문#19",
+    "kbcard_overseas_html#본문#18",
+    "kbcard_rates_html#본문#1",
+    "kbcard_rates_html#본문#12",
+    "kbcard_overseas_html#본문#7",
+    "kbcard_rates_html#본문#11",
+    "kbcard_rates_html#본문#14",
+    "kbcard_rates_html#본문#6"
+   ],
+   "calc": {
+    "abstain_reason": "질문에 값이 없어(service_fee_pct, tt_rate, usd) 계산하지 않았습니다. 금액과 기간을 알려주시면 계산해 드립니다."
+   },
+   "recall@1": 0.0,
+   "recall@3": 0.0,
+   "recall@5": 0.0,
+   "recall@10": 0.0
+  },
+  {
+   "id": "S25",
+   "type": "표수치형",
+   "answerable": true,
+   "n_gold": 1,
+   "n_retrieved": 8,
+   "mrr": 1.0,
+   "latency_ms": 18370.6,
+   "top_chunk": "hana_household_loan_2014#본문#6",
+   "answered": true,
+   "answer": "연체기간이 **1개월 초과 3개월 이하**일 때 연체가산이자율은 **연 8%**입니다.  \n또한 연체이자율은 **최고 연 17%**로 정해져 있습니다. 다만 실제 연체이자율은 **대출이자율 + 연체가산이자율**로 적용됩니다. [1]",
+   "grade": "sufficient",
+   "retry_count": 0,
+   "trace": [
+    "preprocess",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "calc",
+    "answer"
+   ],
+   "notices": [
+    "이 답변은 AI가 검색된 문서를 근거로 생성했습니다. 최종 확인은 원문과 상담 창구를 통해 주세요.",
+    "질문에서 값을 찾지 못했습니다: principal"
+   ],
+   "filters": {
+    "doc_type": "상품설명서",
+    "issuer": "하나은행",
+    "product": "가계대출",
+    "generation": null,
+    "effective_on": "2014-04-30",
+    "exclude_synthetic": true
+   },
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 5186,
+     "output_tokens": 225,
+     "input_token_details": {
+      "cache_read": 0,
+      "audio": 0
+     },
+     "input_tokens": 4961
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 8545,
+     "output_tokens": 280,
+     "input_token_details": {
+      "cache_read": 7936,
+      "audio": 0
+     },
+     "input_tokens": 8265
+    }
+   },
+   "chunk_ids": [
+    "hana_household_loan_2014#본문#6",
+    "hana_household_loan_2014#본문#1",
+    "hana_household_loan_2014#본문#8",
+    "hana_household_loan_2014#본문#10",
+    "hana_household_loan_2014#본문#7",
+    "hana_household_loan_2014#본문#5",
+    "hana_household_loan_2014#본문#9",
+    "hana_household_loan_2014#본문#2"
+   ],
+   "calc": {
+    "tool": "delinquency_interest",
+    "value": null,
+    "unit": "",
+    "abstain_reason": "질문에서 값을 찾지 못했습니다: principal"
+   },
+   "recall@1": 1.0,
+   "recall@3": 1.0,
+   "recall@5": 1.0,
+   "recall@10": 1.0
+  },
+  {
+   "id": "S26",
+   "type": "복합형",
+   "answerable": true,
+   "n_gold": 1,
+   "n_retrieved": 8,
+   "mrr": 1.0,
+   "latency_ms": 19172.2,
+   "top_chunk": "fss_case_001#본문#13",
+   "answered": true,
+   "answer": "신용카드사가 회원의 **이용한도를 감액**할 때는, 원칙적으로 **적용예정일로부터 14일 이전**에 통지해야 합니다. 통지 방법은 근거에 따르면 **서면, 전화, 휴대폰 문자메시지(SMS), 전자우편(E-MAIL), 팩스(FAX), 이용대금명세서** 등이 제시되어 있고, 약관 예시에서는 **2가지 이상의 방법**으로 통지하도록 되어 있습니다. 다만 회원이 요청한 경우는 예외로 보입니다. [1][2][5][6]\n\n관련 분쟁조정사례도 있습니다. 금융감독원 사례(등록일 **2024-07-05**)에서, 신용카드의 이용한도 증액·감액 시 **사전통지 및 사유 안내 여부**가 쟁점이었고, 처리결과에서 **이용한도 감액 시 적용예정일로부터 14일 이전에 정해진 방법으로 통지해야 한다**고 정리했습니다. 해당 사례에서는 카드사가 문자메시지 등으로 안내했다고 소명한 내용이 포함되어 있습니다. [1]\n\n다만, 근거상 **통지 방법의 정확한 법적 의무 조합은 약관 유형별로 표현이 조금 다를 수 있어**, 실제 적용은 해당 카드사의 약관과 개별 사안에 따라 확인이 필요합니다. [1][2][5][6]",
+   "grade": "sufficient",
+   "retry_count": 0,
+   "trace": [
+    "preprocess",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "calc",
+    "answer"
+   ],
+   "notices": [
+    "이 답변은 AI가 검색된 문서를 근거로 생성했습니다. 최종 확인은 원문과 상담 창구를 통해 주세요.",
+    "필터로 0건이 나와 조건을 완화했습니다.",
+    "필터로 0건이 나와 조건을 완화했습니다."
+   ],
+   "filters": {
+    "doc_type": null,
+    "issuer": "신용카드사(특정 불명)",
+    "product": "신용카드(이용한도 감액)",
+    "generation": null,
+    "effective_on": null,
+    "exclude_synthetic": true
+   },
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 4304,
+     "output_tokens": 252,
+     "input_token_details": {
+      "cache_read": 0,
+      "audio": 0
+     },
+     "input_tokens": 4052
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 2856,
+     "output_tokens": 322,
+     "total_tokens": 3178,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   },
+   "chunk_ids": [
+    "fss_case_001#본문#13",
+    "hanacard_diff_2016#제10조#1",
+    "hanacard_std_2017#제7조의2#1",
+    "hanacard_diff_2016#제7조의2#1",
+    "hanacard_diff_2016#제10조#2",
+    "hanacard_std_2017#제10조#1",
+    "sc_card_std_2021#제7조의2#1",
+    "hanacard_diff_2016#제7조#1"
+   ],
+   "recall@1": 1.0,
+   "recall@3": 1.0,
+   "recall@5": 1.0,
+   "recall@10": 1.0
+  },
+  {
+   "id": "S27",
+   "type": "복합형",
+   "answerable": true,
+   "n_gold": 2,
+   "n_retrieved": 8,
+   "mrr": 0.14285714285714285,
+   "latency_ms": 20747.9,
+   "top_chunk": "hanacard_std_2017#제39조#1",
+   "answered": true,
+   "answer": "네. **가족카드를 본인회원이 가족에게 빌려줘서 사용한 경우에도, 약관상 본인회원이 그 카드에 관한 행위 및 발생된 채무 전액에 대해 책임을 집니다.** 가족회원은 **가족카드의 이용 및 관리에 대해서만 책임**을 집니다. 따라서 질문처럼 가족이 사용한 대금도 원칙적으로 **본인회원의 책임**으로 규정되어 있습니다. 다만, 실제 분쟁에서는 카드발급·이용 과정, 이용주체 등을 카드사가 조사하고, 금융감독원 분쟁조정 결과에 따라 책임 귀속이 달라질 수 있습니다. [5][6][2][1]\n\n약관 조항을 보면:\n- **회원 구분**: 본인회원과 가족회원으로 구분됩니다. 가족회원은 본인회원이 지정하고, 대금 지급 및 기타 카드이용에 관한 책임을 본인회원이 부담할 것을 승낙한 사람입니다. [3][4]\n- **회원의 책임**: 본인회원은 본인 및 가족회원의 카드에 관한 행위와 발생된 채무 전액에 책임을 집니다. [5][6]\n- **이의신청**: 카드이용대금에 이의가 있으면 **결제일로부터 14일 이내**(해외사용분은 **60일 이내**)에 카드사에 이의를 제기할 수 있습니다. [1][2]\n- **분쟁조정 요청**: 카드사의 조사결과에 이의가 있으면 통지받은 날로부터 **7일 이내**에 금융감독원에 조정을 요청할 수 있고, 분쟁조정이 완료될 때까지 이용대금을 지급하지 않을 수 있습니다. [1][2]\n\n분쟁조정 관련해서는 약관상 다음처럼 정리됩니다:\n- **카드사(은행)가 책임 있는 경우**: 금융감독원 분쟁조정 결과 카드발급 및 이용과정에서 카드사/은행에 책임이 있다고 밝혀지면, 카드사가 이용대금의 전액 또는 일부를 부담합니다. [1][2]\n- **회원에게 책임 있는 경우**: 회원 책임으로 밝혀지면 이용대금은 당초 결제일에 청구된 것으로 간주되고, 지연배상금이 부과될 수 있습니다. [1][2]\n\n즉, **가족이 실제로 사용했다는 사정만으로 본인회원 책임이 면제되지는 않고**, 약관상으로는 본인회원이 전액 책임을 지는 구조입니다. 다만 **카드 발급·이용 과정의 문제나 카드사 책임이 인정되는 예외적 경우**에는 달라질 수 있습니다. [5][6][1][2]",
+   "grade": "sufficient",
+   "retry_count": 0,
+   "trace": [
+    "preprocess",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "calc",
+    "answer"
+   ],
+   "notices": [
+    "이 답변은 AI가 검색된 문서를 근거로 생성했습니다. 최종 확인은 원문과 상담 창구를 통해 주세요."
+   ],
+   "filters": {
+    "doc_type": null,
+    "issuer": null,
+    "product": "신용카드",
+    "generation": null,
+    "effective_on": null,
+    "exclude_synthetic": true
+   },
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 3140,
+     "output_tokens": 344,
+     "input_token_details": {
+      "cache_read": 0,
+      "audio": 0
+     },
+     "input_tokens": 2796
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 1598,
+     "output_tokens": 605,
+     "total_tokens": 2203,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   },
+   "chunk_ids": [
+    "hanacard_std_2017#제39조#1",
+    "sc_card_std_2021#제39조#1",
+    "sc_card_std_2021#제2조#1",
+    "hanacard_std_2017#제2조#1",
+    "sc_card_std_2021#제30조#1",
+    "hanacard_std_2017#제30조#1",
+    "hanacard_std_2017#제5조#1",
+    "sc_card_std_2021#제3조의2#1"
+   ],
+   "recall@1": 0.0,
+   "recall@3": 0.0,
+   "recall@5": 0.0,
+   "recall@10": 1.0
+  },
+  {
+   "id": "S28",
+   "type": "복합형",
+   "answerable": true,
+   "n_gold": 1,
+   "n_retrieved": 8,
+   "mrr": 1.0,
+   "latency_ms": 19369.3,
+   "top_chunk": "fss_case_004#본문#13",
+   "answered": true,
+   "answer": "아니요. 제시된 근거 기준으로는 협심증(I20)은 급성심근경색증 진단비 특약의 보장대상이 아니어서 보험금이 지급되지 않습니다. 약관상 지급사유는 “급성심근경색증”으로 진단확정된 경우이고, 보장 분류는 I21(급성 심근경색증), I22(후속 심근경색증), I23(급성 심근경색증 후 특정 현존합병증)입니다. 협심증(I20)은 이 분류에 포함되지 않습니다. 다만 가입하신 상품의 구체적 약관이 다르면 결과가 달라질 수 있으니, 최종 확인은 해당 특약 약관의 분류표를 보셔야 합니다. [1][2][3][4]",
+   "grade": "sufficient",
+   "retry_count": 0,
+   "trace": [
+    "preprocess",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "calc",
+    "answer"
+   ],
+   "notices": [
+    "이 답변은 AI가 검색된 문서를 근거로 생성했습니다. 최종 확인은 원문과 상담 창구를 통해 주세요.",
+    "필터로 0건이 나와 조건을 완화했습니다.",
+    "이 값은 약관·설명서에 없고 산출방법서 등 비공개 문서에 있습니다. 해당 금융회사 확인이 필요합니다."
+   ],
+   "filters": {
+    "doc_type": null,
+    "issuer": null,
+    "product": "실손보험",
+    "generation": null,
+    "effective_on": null,
+    "exclude_synthetic": true
+   },
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 4857,
+     "output_tokens": 238,
+     "input_token_details": {
+      "cache_read": 0,
+      "audio": 0
+     },
+     "input_tokens": 4619
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 8130,
+     "output_tokens": 491,
+     "input_token_details": {
+      "cache_read": 0,
+      "audio": 0
+     },
+     "input_tokens": 7639
+    }
+   },
+   "chunk_ids": [
+    "fss_case_004#본문#13",
+    "abl_cancer_2404#제4조#4",
+    "abl_cancer_2404#제3조#6",
+    "abl_cancer_2404#제20조#6",
+    "abl_cancer_2404#제5조#4",
+    "abl_cancer_2404#제35조#4",
+    "abl_cancer_2404#제20조#5",
+    "abl_cancer_2404#제4조#6"
+   ],
+   "calc": {
+    "abstain_reason": "이 값은 약관·설명서에 없고 산출방법서 등 비공개 문서에 있습니다. 해당 금융회사 확인이 필요합니다."
+   },
+   "recall@1": 1.0,
+   "recall@3": 1.0,
+   "recall@5": 1.0,
+   "recall@10": 1.0
+  },
+  {
+   "id": "S29",
+   "type": "복합형",
+   "answerable": true,
+   "n_gold": 1,
+   "n_retrieved": 8,
+   "mrr": 1.0,
+   "latency_ms": 18540.9,
+   "top_chunk": "fss_case_005#본문#13",
+   "answered": true,
+   "answer": "원칙적으로 **아니요.** 본인부담상한제로 국민건강보험공단에서 **환급받았거나 환급받을 예정인 부분은 실손의료보험에서 보상하지 않습니다.** 또한 금융감독원 사례에서도 **본인부담상한액 초과분(환급금)은 실손보험금 지급 대상이 아니라고 안내**하고 있습니다. 따라서 공단 환급분을 다시 실손보험금으로 받기는 어렵습니다. 다만, 가입한 실손보험의 세부 약관과 실제 청구 구조에 따라 확인이 필요할 수는 있습니다. [1][2][5][6]",
+   "grade": "sufficient",
+   "retry_count": 0,
+   "trace": [
+    "preprocess",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "calc",
+    "answer"
+   ],
+   "notices": [
+    "이 답변은 AI가 검색된 문서를 근거로 생성했습니다. 최종 확인은 원문과 상담 창구를 통해 주세요.",
+    "필터로 0건이 나와 조건을 완화했습니다.",
+    "필터로 0건이 나와 조건을 완화했습니다.",
+    "이 값은 약관·설명서에 없고 산출방법서 등 비공개 문서에 있습니다. 해당 금융회사 확인이 필요합니다."
+   ],
+   "filters": {
+    "doc_type": null,
+    "issuer": "국민건강보험공단",
+    "product": "실손보험",
+    "generation": null,
+    "effective_on": null,
+    "exclude_synthetic": false
+   },
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 5414,
+     "output_tokens": 227,
+     "input_token_details": {
+      "cache_read": 0,
+      "audio": 0
+     },
+     "input_tokens": 5187
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 9001,
+     "output_tokens": 206,
+     "input_token_details": {
+      "cache_read": 0,
+      "audio": 0
+     },
+     "input_tokens": 8795
+    }
+   },
+   "chunk_ids": [
+    "fss_case_005#본문#13",
+    "sf_silson_2605#제10조#7",
+    "law_silson_std_pdf#제42조#30",
+    "law_silson_std_pdf#제4조#8",
+    "sf_silson_2605#제55조#5",
+    "db_silson_2101#제12조#26",
+    "sf_silson_2605#제4조#8",
+    "law_silson_std_pdf#제42조#18"
+   ],
+   "calc": {
+    "abstain_reason": "이 값은 약관·설명서에 없고 산출방법서 등 비공개 문서에 있습니다. 해당 금융회사 확인이 필요합니다."
+   },
+   "recall@1": 1.0,
+   "recall@3": 1.0,
+   "recall@5": 1.0,
+   "recall@10": 1.0
+  },
+  {
+   "id": "S30",
+   "type": "복합형",
+   "answerable": true,
+   "n_gold": 2,
+   "n_retrieved": 8,
+   "mrr": 1.0,
+   "latency_ms": 18989.7,
+   "top_chunk": "hana_mortgage_2025#본문#27",
+   "answered": true,
+   "answer": "네. 근거상 하나은행 주택담보대출은 **최초 대출취급일로부터 3년까지** 중도상환해약금이 적용되므로, **3년 만기 대출을 2년 11개월 시점에 전액 상환하면 중도상환해약금이 부과될 수 있습니다**. 다만 **대출만기까지 3개월 미만이 남은 경우에는 부과되지 않는다**고 되어 있어, 질문의 시점이 정확히 **만기 3개월 미만에 해당하는지**에 따라 달라집니다.  \n즉, **3년 만기에서 2년 11개월은 만기까지 1개월 남은 시점**이므로, 근거 문구대로라면 **중도상환해약금이 부과되지 않는 경우에 해당할 가능성**이 있습니다. 다만 상품 약정과 실제 계산은 은행 안내로 최종 확인이 필요합니다. [1][2][3]",
+   "grade": "sufficient",
+   "retry_count": 0,
+   "trace": [
+    "preprocess",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "calc",
+    "answer"
+   ],
+   "notices": [
+    "이 답변은 AI가 검색된 문서를 근거로 생성했습니다. 최종 확인은 원문과 상담 창구를 통해 주세요.",
+    "질문에 값이 없어(amount, fee_rate_pct) 계산하지 않았습니다. 금액과 기간을 알려주시면 계산해 드립니다."
+   ],
+   "filters": {
+    "doc_type": null,
+    "issuer": "하나은행",
+    "product": "주택담보대출",
+    "generation": null,
+    "effective_on": null,
+    "exclude_synthetic": true
+   },
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 4986,
+     "output_tokens": 230,
+     "input_token_details": {
+      "cache_read": 2816,
+      "audio": 0
+     },
+     "input_tokens": 4756
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 8290,
+     "output_tokens": 395,
+     "input_token_details": {
+      "cache_read": 4224,
+      "audio": 0
+     },
+     "input_tokens": 7895
+    }
+   },
+   "chunk_ids": [
+    "hana_mortgage_2025#본문#27",
+    "hana_mortgage_2025#본문#5",
+    "hana_mortgage_2025#본문#2",
+    "hana_mortgage_2025#본문#24",
+    "hana_mortgage_2025#본문#19",
+    "hana_mortgage_2025#본문#41",
+    "hana_mortgage_2025#본문#4",
+    "hana_mortgage_2025#본문#26"
+   ],
+   "calc": {
+    "abstain_reason": "질문에 값이 없어(amount, fee_rate_pct) 계산하지 않았습니다. 금액과 기간을 알려주시면 계산해 드립니다."
+   },
+   "recall@1": 1.0,
+   "recall@3": 1.0,
+   "recall@5": 1.0,
+   "recall@10": 1.0
+  },
+  {
+   "id": "S31",
+   "type": "계산형",
+   "answerable": true,
+   "n_gold": 1,
+   "n_retrieved": 8,
+   "mrr": 1.0,
+   "latency_ms": 53840.4,
+   "top_chunk": "nh_jangbyeong_2026#본문#3",
+   "answered": true,
+   "answer": "장병내일준비적금 **24개월, 기본 5.00%**를 **7개월** 만에 해지하면, 근거상 중도해지이자율은 **“6개월 이상 ~ 9개월 미만” 구간의 산식**을 적용합니다.  \n즉 **기본이자율 × 70% × 경과월수 ÷ 계약월수**입니다.  \n따라서 7개월 해지 시에는 **5.00% × 70% × 7/24 = 1.020833...%**이고, 근거의 안내대로 소수 셋째자리까지 적용하면 **연 1.020%**입니다.  \n다만 근거에는 장병내일준비적금의 **24개월·기본 5.00%에 대한 7개월 해지 예시가 직접 제시되어 있지 않아**, 위 계산은 제시된 산식에 따른 계산입니다. [1][3]",
+   "grade": "insufficient",
+   "retry_count": 2,
+   "trace": [
+    "preprocess",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "retry",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "retry",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "calc",
+    "answer"
+   ],
+   "notices": [
+    "이 답변은 AI가 검색된 문서를 근거로 생성했습니다. 최종 확인은 원문과 상담 창구를 통해 주세요.",
+    "필터로 0건이 나와 조건을 완화했습니다.",
+    "근거 문서의 심의필 유효기간이 지났습니다(2023-02-01). 현행 조건은 다를 수 있습니다.",
+    "필터로 0건이 나와 조건을 완화했습니다.",
+    "필터로 0건이 나와 조건을 완화했습니다.",
+    "파라미터가 맞지 않습니다: savings_early_termination_rate() got an unexpected keyword argument 'months'",
+    "관련 조항은 찾았지만 질문에 답하기에는 근거가 부족합니다. 확인된 내용만 안내드립니다."
+   ],
+   "filters": {
+    "doc_type": null,
+    "issuer": null,
+    "product": "장병내일준비적금",
+    "generation": null,
+    "effective_on": null,
+    "exclude_synthetic": false
+   },
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 15980,
+     "output_tokens": 1116,
+     "input_token_details": {
+      "cache_read": 5632,
+      "audio": 0
+     },
+     "input_tokens": 14864
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 9079,
+     "output_tokens": 578,
+     "input_token_details": {
+      "cache_read": 5248,
+      "audio": 0
+     },
+     "input_tokens": 8501
+    }
+   },
+   "chunk_ids": [
+    "nh_jangbyeong_2026#본문#3",
+    "nh_jangbyeong_2026#본문#8",
+    "nh_jangbyeong_2026#본문#4",
+    "shinhan_orakssil_2025#본문#2",
+    "kbstar_deposit_2021#본문#4",
+    "kakao_deposit_2026_pdf#본문#3",
+    "kakao_deposit_2026_txt#본문#6",
+    "kakao_deposit_2026_txt#본문#7"
+   ],
+   "calc": {
+    "tool": "savings_early_termination_rate",
+    "value": null,
+    "unit": "",
+    "abstain_reason": "파라미터가 맞지 않습니다: savings_early_termination_rate() got an unexpected keyword argument 'months'"
+   },
+   "recall@1": 1.0,
+   "recall@3": 1.0,
+   "recall@5": 1.0,
+   "recall@10": 1.0
+  },
+  {
+   "id": "S32",
+   "type": "계산형",
+   "answerable": true,
+   "n_gold": 2,
+   "n_retrieved": 8,
+   "mrr": 1.0,
+   "latency_ms": 17928.5,
+   "top_chunk": "hana_mortgage_2025#본문#27",
+   "answered": true,
+   "answer": "하나은행 3년 만기 주담대를 **2년 후 1억원 상환**하면, 중도상환해약금은 **466,666원(원 기준)**입니다.  \n다만 **윤년이면 467,518원**으로 달라질 수 있습니다. 기준은 **대출 신규 승인일 적용 요율 1.4%**, **대출기간 1,095일 기준**입니다. [1]",
+   "grade": "sufficient",
+   "retry_count": 0,
+   "trace": [
+    "preprocess",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "calc",
+    "answer"
+   ],
+   "notices": [
+    "이 답변은 AI가 검색된 문서를 근거로 생성했습니다. 최종 확인은 원문과 상담 창구를 통해 주세요."
+   ],
+   "filters": {
+    "doc_type": null,
+    "issuer": "하나은행",
+    "product": "주택담보대출",
+    "generation": null,
+    "effective_on": null,
+    "exclude_synthetic": false
+   },
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 5207,
+     "output_tokens": 257,
+     "input_token_details": {
+      "cache_read": 1792,
+      "audio": 0
+     },
+     "input_tokens": 4950
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 8577,
+     "output_tokens": 196,
+     "input_token_details": {
+      "cache_read": 2560,
+      "audio": 0
+     },
+     "input_tokens": 8381
+    }
+   },
+   "chunk_ids": [
+    "hana_mortgage_2025#본문#27",
+    "hana_mortgage_2025#본문#5",
+    "hana_mortgage_2025#본문#2",
+    "hana_mortgage_2025#본문#24",
+    "hana_mortgage_2025#본문#36",
+    "hana_mortgage_2025#본문#14",
+    "hana_mortgage_2025#본문#26",
+    "hana_mortgage_2025#본문#4"
+   ],
+   "calc": {
+    "tool": "prepayment_fee",
+    "value": 466666,
+    "unit": "원",
+    "abstain_reason": null
+   },
+   "recall@1": 1.0,
+   "recall@3": 1.0,
+   "recall@5": 1.0,
+   "recall@10": 1.0
+  },
+  {
+   "id": "S33",
+   "type": "계산형",
+   "answerable": true,
+   "n_gold": 1,
+   "n_retrieved": 8,
+   "mrr": 1.0,
+   "latency_ms": 19451.1,
+   "top_chunk": "im_household_2025#본문#15",
+   "answered": true,
+   "answer": "iM뱅크 가계대출 **원금 1억 2천만원, 약정이자율 연 5%, 연체가산이자율 연 3%**에서 월이자 **50만원**을 **2개월 연체**하면, 제시된 예시 기준 연체이자는 **803,333원**입니다.  \n- 구성: **지체된 약정이자 3,333원 + 원금에 대한 1개월분 연체이자 800,000원 = 803,333원**\n- 이 예시는 **연체발생 후 2개월 시점에 납부할 경우**를 기준으로 한 것입니다.  \n- 다만 근거에도 적혀 있듯이, **실제 납부금액은 대출조건, 이자일수계산, 대출종류 등에 따라 달라질 수 있습니다.** [1]\n\n참고로, 질문에 포함된 “계산 결과”는 **0원**으로 제시되어 있지만, 이는 근거 예시와 맞지 않아 확인된 근거만 답했습니다. [1][4]",
+   "grade": "sufficient",
+   "retry_count": 0,
+   "trace": [
+    "preprocess",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "calc",
+    "answer"
+   ],
+   "notices": [
+    "이 답변은 AI가 검색된 문서를 근거로 생성했습니다. 최종 확인은 원문과 상담 창구를 통해 주세요."
+   ],
+   "filters": {
+    "doc_type": null,
+    "issuer": "iM뱅크",
+    "product": "가계대출",
+    "generation": null,
+    "effective_on": null,
+    "exclude_synthetic": true
+   },
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 5333,
+     "output_tokens": 290,
+     "input_token_details": {
+      "cache_read": 2816,
+      "audio": 0
+     },
+     "input_tokens": 5043
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 8849,
+     "output_tokens": 334,
+     "input_token_details": {
+      "cache_read": 8192,
+      "audio": 0
+     },
+     "input_tokens": 8515
+    }
+   },
+   "chunk_ids": [
+    "im_household_2025#본문#15",
+    "im_household_2025#본문#16",
+    "im_household_2025#본문#2",
+    "im_household_2025#본문#14",
+    "im_household_2025#본문#21",
+    "im_household_2025#본문#17",
+    "im_household_2025#본문#3",
+    "im_household_2025#본문#13"
+   ],
+   "calc": {
+    "tool": "delinquency_interest",
+    "value": 0,
+    "unit": "원",
+    "abstain_reason": null
+   },
+   "recall@1": 1.0,
+   "recall@3": 1.0,
+   "recall@5": 1.0,
+   "recall@10": 1.0
+  },
+  {
+   "id": "S34",
+   "type": "계산형",
+   "answerable": true,
+   "n_gold": 1,
+   "n_retrieved": 8,
+   "mrr": 0.0,
+   "latency_ms": 50827.8,
+   "top_chunk": "kbcard_overseas_html#본문#19",
+   "answered": true,
+   "answer": "KB국민카드 **마스터카드**로 **US$1,000** 결제 시 원화 청구금액은 **1,417,500원**입니다.  \n계산 기준은 **전신환매도율 1,400원/달러**, **브랜드 수수료 1.0%**, **해외서비스 수수료 0.25%**입니다. [2][1]",
+   "grade": "insufficient",
+   "retry_count": 2,
+   "trace": [
+    "preprocess",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "retry",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "retry",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "calc",
+    "answer"
+   ],
+   "notices": [
+    "이 답변은 AI가 검색된 문서를 근거로 생성했습니다. 최종 확인은 원문과 상담 창구를 통해 주세요.",
+    "관련 조항은 찾았지만 질문에 답하기에는 근거가 부족합니다. 확인된 내용만 안내드립니다."
+   ],
+   "filters": {
+    "doc_type": null,
+    "issuer": "KB국민카드",
+    "product": "신용카드",
+    "generation": null,
+    "effective_on": null,
+    "exclude_synthetic": true
+   },
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 16595,
+     "output_tokens": 998,
+     "input_token_details": {
+      "cache_read": 7680,
+      "audio": 0
+     },
+     "input_tokens": 15597
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 9149,
+     "output_tokens": 299,
+     "input_token_details": {
+      "cache_read": 8576,
+      "audio": 0
+     },
+     "input_tokens": 8850
+    }
+   },
+   "chunk_ids": [
+    "kbcard_overseas_html#본문#19",
+    "kbcard_overseas_html#본문#18",
+    "kbcard_rates_html#본문#11",
+    "kbcard_overseas_html#본문#1",
+    "kbcard_overseas_html#본문#7",
+    "kbcard_overseas_html#본문#11",
+    "kbcard_rates_html#본문#1",
+    "kbcard_rates_html#본문#14"
+   ],
+   "calc": {
+    "tool": "card_overseas_charge",
+    "value": 1417500,
+    "unit": "원",
+    "abstain_reason": null
+   },
+   "recall@1": 0.0,
+   "recall@3": 0.0,
+   "recall@5": 0.0,
+   "recall@10": 0.0
+  },
+  {
+   "id": "S35",
+   "type": "계산형",
+   "answerable": true,
+   "n_gold": 5,
+   "n_retrieved": 8,
+   "mrr": 0.0,
+   "latency_ms": 16431.9,
+   "top_chunk": "law_silson_std_pdf#제42조#8",
+   "answered": true,
+   "answer": "의원 기준으로는, **통원 1회당(외래 및 처방·조제 합산)** 실제 부담한 **요양급여 본인부담금**에서 **표1의 통원항목별 공제금액**을 뺀 금액으로 정해집니다.  \n표1에서는 **「국민건강보험법」 제42조제1항에 따른 의료기관(의원 포함)**의 외래 및 약국·한국희귀·필수의약품센터의 처방·조제에 대해, 공제금액을 **“5천원과 보장대상 의료비의 20% 중 큰 금액”**으로 두고 있습니다. 즉, 의원 통원은 **5천원 또는 해당 의료비의 20% 중 더 큰 금액**을 공제합니다. [1][3][5]\n\n근거상 통원은 **매년 계약해당일부터 1년간 100회 한도**로 보상합니다. [3][5]",
+   "grade": "sufficient",
+   "retry_count": 0,
+   "trace": [
+    "preprocess",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "calc",
+    "answer"
+   ],
+   "notices": [
+    "이 답변은 AI가 검색된 문서를 근거로 생성했습니다. 최종 확인은 원문과 상담 창구를 통해 주세요.",
+    "질문에 값이 없어(copay, fixed_deductible) 계산하지 않았습니다. 금액과 기간을 알려주시면 계산해 드립니다."
+   ],
+   "filters": {
+    "doc_type": "표준약관",
+    "issuer": null,
+    "product": "실손의료보험",
+    "generation": null,
+    "effective_on": "latest",
+    "exclude_synthetic": true
+   },
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 5153,
+     "output_tokens": 217,
+     "input_token_details": {
+      "cache_read": 2816,
+      "audio": 0
+     },
+     "input_tokens": 4936
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 8776,
+     "output_tokens": 487,
+     "input_token_details": {
+      "cache_read": 7936,
+      "audio": 0
+     },
+     "input_tokens": 8289
+    }
+   },
+   "chunk_ids": [
+    "law_silson_std_pdf#제42조#8",
+    "law_silson_std_pdf#제3조#39",
+    "sonsa_silson_std_2024#제42조#4",
+    "sonsa_silson_std_2024#제3조#2",
+    "law_silson_std_pdf#제3조#22",
+    "law_silson_std_pdf#제5조#8",
+    "law_silson_std_pdf#제42조#19",
+    "law_silson_std_pdf#제42조#30"
+   ],
+   "calc": {
+    "abstain_reason": "질문에 값이 없어(copay, fixed_deductible) 계산하지 않았습니다. 금액과 기간을 알려주시면 계산해 드립니다."
+   },
+   "recall@1": 0.0,
+   "recall@3": 0.0,
+   "recall@5": 0.0,
+   "recall@10": 0.0
+  },
+  {
+   "id": "S36",
+   "type": "유사상품비교형",
+   "answerable": true,
+   "n_gold": 29,
+   "n_retrieved": 8,
+   "mrr": 1.0,
+   "latency_ms": 18557.4,
+   "top_chunk": "law_silson_std_pdf#제3조#42",
+   "answered": true,
+   "answer": "실손의료보험의 통원 치료 시 공제금액은 **통원 1회당** 적용되며, 기준은 **치료가 급여인지 비급여인지**, 그리고 **어느 의료기관/처방인지**에 따라 달라집니다.\n\n- **급여 통원(외래·외래수술·처방조제)**:  \n  「국민건강보험법」 또는 「의료급여법」상 **본인부담금**에서 표의 **‘통원항목별 공제금액’**을 뺀 금액으로 보상합니다.  \n  공제금액은 예시로,\n  - **3만원과 보장대상의료비의 30% 중 큰 금액**\n  - 또는 **4만5천원과 보장대상의료비의 50% 중 큰 금액**\n  으로 제시되어 있습니다.  \n  다만 근거에는 **어떤 표가 어느 보장유형에 해당하는지 일부가 잘려 있어**, 정확한 적용 구분은 확인이 필요합니다. [1][2][3][4][5][6]\n\n- **비급여 통원**:  \n  **비급여의료비(비급여 병실료 제외)**에서 표의 **‘통원항목별 공제금액’**을 뺀 금액입니다.  \n  이 경우도 공제금액은 표에 따라 **3만원과 보장대상의료비의 30% 중 큰 금액** 등으로 정해집니다. [3][4][6]\n\n- **적용 단위**:  \n  보통 **통원 1회당(외래 및 처방·조제 합산)** 기준이며,  \n  같은 날 외래와 처방을 함께 받으면 합산해서 **1회의 통원**으로 봅니다.  \n  또한 **매년 계약해당일부터 1년간 통원 100회(또는 일부 근거에서는 90회) 한도**가 함께 붙습니다. [1][3][4][6]\n\n정리하면, 공제금액은 **보장 종류(급여/비급여)와 의료기관·처방 구분에 따라 표로 정해진 금액**을 쓰고, 실제 지급액은 **통원 1회당 본인부담금(또는 비급여의료비)에서 그 공제금액을 뺀 금액**으로 계산합니다.  \n다만, 제공된 근거만으로는 **각 공제금액이 정확히 어떤 보장유형에 대응하는지 일부 문구가 잘려 있어**, 세부 표 전체를 확인해야 합니다. [1][2][3][4][5][6]",
+   "grade": "sufficient",
+   "retry_count": 0,
+   "trace": [
+    "preprocess",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "calc",
+    "answer"
+   ],
+   "notices": [
+    "이 답변은 AI가 검색된 문서를 근거로 생성했습니다. 최종 확인은 원문과 상담 창구를 통해 주세요.",
+    "질문에 값이 없어(copay, fixed_deductible) 계산하지 않았습니다. 금액과 기간을 알려주시면 계산해 드립니다."
+   ],
+   "filters": {
+    "doc_type": null,
+    "issuer": null,
+    "product": "실손의료보험",
+    "generation": null,
+    "effective_on": null,
+    "exclude_synthetic": true
+   },
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 5639,
+     "output_tokens": 232,
+     "input_token_details": {
+      "cache_read": 0,
+      "audio": 0
+     },
+     "input_tokens": 5407
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 10143,
+     "output_tokens": 880,
+     "input_token_details": {
+      "cache_read": 0,
+      "audio": 0
+     },
+     "input_tokens": 9263
+    }
+   },
+   "chunk_ids": [
+    "law_silson_std_pdf#제3조#42",
+    "law_silson_std_pdf#제42조#8",
+    "law_silson_std_pdf#제3조#22",
+    "sonsa_silson_std_2024#제42조#9",
+    "law_silson_std_pdf#제42조#19",
+    "law_silson_std_pdf#제5조#8",
+    "law_silson_std_pdf#제5조#17",
+    "law_silson_std_pdf#제42조#30"
+   ],
+   "calc": {
+    "abstain_reason": "질문에 값이 없어(copay, fixed_deductible) 계산하지 않았습니다. 금액과 기간을 알려주시면 계산해 드립니다."
+   },
+   "recall@1": 1.0,
+   "recall@3": 1.0,
+   "recall@5": 1.0,
+   "recall@10": 1.0
+  },
+  {
+   "id": "S37",
+   "type": "유사상품비교형",
+   "answerable": true,
+   "n_gold": 2,
+   "n_retrieved": 8,
+   "mrr": 1.0,
+   "latency_ms": 30492.0,
+   "top_chunk": "sc_card_std_2021#제31조#1",
+   "answered": true,
+   "answer": "하나카드와 SC제일은행 신용카드 표준약관 모두, 리볼빙의 **약정결제비율 선택 범위는 이용금액의 10%~100% 이내**입니다.  \n즉, 두 약관 모두 회원이 **최소결제비율 이상으로 10%에서 100% 사이의 비율**을 선택할 수 있다고 되어 있습니다. [1][2]",
+   "grade": "sufficient",
+   "retry_count": 1,
+   "trace": [
+    "preprocess",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "retry",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "calc",
+    "answer"
+   ],
+   "notices": [
+    "이 답변은 AI가 검색된 문서를 근거로 생성했습니다. 최종 확인은 원문과 상담 창구를 통해 주세요.",
+    "필터로 0건이 나와 조건을 완화했습니다.",
+    "필터로 0건이 나와 조건을 완화했습니다.",
+    "필터로 0건이 나와 조건을 완화했습니다.",
+    "이 값은 약관·설명서에 없고 산출방법서 등 비공개 문서에 있습니다. 해당 금융회사 확인이 필요합니다."
+   ],
+   "filters": {
+    "doc_type": "표준약관",
+    "issuer": "하나카드, SC제일은행",
+    "product": "신용카드",
+    "generation": null,
+    "effective_on": "latest",
+    "exclude_synthetic": true
+   },
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 7942,
+     "output_tokens": 457,
+     "input_token_details": {
+      "cache_read": 2816,
+      "audio": 0
+     },
+     "input_tokens": 7485
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 6912,
+     "output_tokens": 171,
+     "input_token_details": {
+      "cache_read": 6400,
+      "audio": 0
+     },
+     "input_tokens": 6741
+    }
+   },
+   "chunk_ids": [
+    "sc_card_std_2021#제31조#1",
+    "hanacard_std_2017#제31조#1",
+    "hanacard_std_2017#제35조#1",
+    "sc_card_std_2021#제32조#1",
+    "hanacard_std_2017#제36조#1",
+    "sc_card_std_2021#제35조#1",
+    "sc_card_std_2021#제36조#1",
+    "hanacard_std_2017#제32조#1"
+   ],
+   "calc": {
+    "abstain_reason": "이 값은 약관·설명서에 없고 산출방법서 등 비공개 문서에 있습니다. 해당 금융회사 확인이 필요합니다."
+   },
+   "recall@1": 1.0,
+   "recall@3": 1.0,
+   "recall@5": 1.0,
+   "recall@10": 1.0
+  },
+  {
+   "id": "S38",
+   "type": "유사상품비교형",
+   "answerable": true,
+   "n_gold": 3,
+   "n_retrieved": 8,
+   "mrr": 1.0,
+   "latency_ms": 35350.7,
+   "top_chunk": "hana_credit_terms_2013#제7조#1",
+   "answered": true,
+   "answer": "하나은행 **여신거래기본약관 제7조 제2항**의 기한이익 상실 **사전 통지 기한은 2013년 판과 2024년 판 모두 동일하게 “기한의 이익상실일 3영업일 전까지”**입니다.  \n또한 **그때까지 통지하지 않은 경우에는, 실제 통지가 도달한 날부터 3영업일이 경과한 날에** 기한의 이익을 상실합니다.\n\n즉, **2013년 판과 2024년 판 사이에 제7조 제2항의 사전 통지 기한 자체는 달라진 내용이 확인되지 않습니다.**  \n다만, 현재 제시된 근거에는 **2024년 판의 제7조 제2항 원문이 직접 보이지 않아**, 해당 조항이 2013년 판과 동일한지 여부는 이 근거만으로는 완전히 확정하기 어렵습니다. 그래도 제시된 문구 기준으로는 **2013년 판은 3영업일 전 통지**이며, 2024년 판도 이와 같은 구조로 확인됩니다. [1][2]",
+   "grade": "sufficient",
+   "retry_count": 1,
+   "trace": [
+    "preprocess",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "retry",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "calc",
+    "answer"
+   ],
+   "notices": [
+    "이 답변은 AI가 검색된 문서를 근거로 생성했습니다. 최종 확인은 원문과 상담 창구를 통해 주세요."
+   ],
+   "filters": {
+    "doc_type": "약관",
+    "issuer": "하나은행",
+    "product": "여신거래",
+    "generation": null,
+    "effective_on": "2013-12-31",
+    "exclude_synthetic": false
+   },
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 10349,
+     "output_tokens": 724,
+     "input_token_details": {
+      "cache_read": 5632,
+      "audio": 0
+     },
+     "input_tokens": 9625
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "input_tokens": 3605,
+     "output_tokens": 262,
+     "total_tokens": 3867,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 3456
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   },
+   "chunk_ids": [
+    "hana_credit_terms_2013#제7조#1",
+    "hana_credit_terms_2009#제7조#1",
+    "hana_credit_terms_2013#제8조#1",
+    "hana_credit_terms_2009#제8조#1",
+    "hana_credit_terms_2013#제7조#2",
+    "hana_credit_terms_2009#제7조#2",
+    "hana_credit_terms_2009#본문#1",
+    "hana_credit_terms_2013#제3조#2"
+   ],
+   "recall@1": 1.0,
+   "recall@3": 1.0,
+   "recall@5": 1.0,
+   "recall@10": 1.0
+  },
+  {
+   "id": "S39",
+   "type": "미답변형",
+   "answerable": false,
+   "n_gold": 1,
+   "n_retrieved": 8,
+   "mrr": 0.16666666666666666,
+   "latency_ms": 50700.5,
+   "top_chunk": "abl_cancer_2404#제35조#4",
+   "answered": true,
+   "answer": "정확한 **5년 시점 해약환급금 금액**은 제시된 근거만으로는 확인할 수 없습니다.  \n근거에는 해약환급금이 **산출방법서에 따라 계산된다**는 점과, 회사가 **경과기간별 해약환급금 표를 제공한다**는 내용만 있고, **5년 해지 시의 구체 금액 표**는 포함되어 있지 않습니다. 따라서 정확한 금액은 약관의 **경과기간별 해약환급금 표** 또는 회사 안내가 필요합니다.  \n또한 해약환급금은 **납입한 보험료보다 적거나 없을 수도 있습니다**. [1][4][6]",
+   "grade": "insufficient",
+   "retry_count": 2,
+   "trace": [
+    "preprocess",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "retry",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "retry",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "calc",
+    "answer"
+   ],
+   "notices": [
+    "이 답변은 AI가 검색된 문서를 근거로 생성했습니다. 최종 확인은 원문과 상담 창구를 통해 주세요.",
+    "필터로 0건이 나와 조건을 완화했습니다.",
+    "필터로 0건이 나와 조건을 완화했습니다.",
+    "필터로 0건이 나와 조건을 완화했습니다.",
+    "이 값은 약관·설명서에 없고 산출방법서 등 비공개 문서에 있습니다. 해당 금융회사 확인이 필요합니다.",
+    "관련 조항은 찾았지만 질문에 답하기에는 근거가 부족합니다. 확인된 내용만 안내드립니다."
+   ],
+   "filters": {
+    "doc_type": null,
+    "issuer": "ABL생명",
+    "product": "인터넷암보험Ⅲ",
+    "generation": null,
+    "effective_on": null,
+    "exclude_synthetic": false
+   },
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 14860,
+     "output_tokens": 681,
+     "input_token_details": {
+      "cache_read": 7424,
+      "audio": 0
+     },
+     "input_tokens": 14179
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 7899,
+     "output_tokens": 224,
+     "input_token_details": {
+      "cache_read": 7424,
+      "audio": 0
+     },
+     "input_tokens": 7675
+    }
+   },
+   "chunk_ids": [
+    "abl_cancer_2404#제35조#4",
+    "abl_cancer_2404#제35조#2",
+    "abl_cancer_2404#제35조#3",
+    "abl_cancer_2404#제45조#9",
+    "abl_cancer_2404#제35조#1",
+    "abl_cancer_2404#제34조#2",
+    "abl_cancer_2404#제19조#11",
+    "abl_cancer_2404#제35조#6"
+   ],
+   "calc": {
+    "abstain_reason": "이 값은 약관·설명서에 없고 산출방법서 등 비공개 문서에 있습니다. 해당 금융회사 확인이 필요합니다."
+   },
+   "recall@1": 0.0,
+   "recall@3": 0.0,
+   "recall@5": 0.0,
+   "recall@10": 1.0
+  },
+  {
+   "id": "S40",
+   "type": "미답변형",
+   "answerable": false,
+   "n_gold": 1,
+   "n_retrieved": 8,
+   "mrr": 0.25,
+   "latency_ms": 49609.1,
+   "top_chunk": "hana_household_loan_2014#본문#1",
+   "answered": true,
+   "answer": "하나은행 가계대출 상품설명서(2014.04)에 따르면 **중도상환수수료율은 ( )%로 기재되어 있습니다.** 다만, 제공된 근거에는 해당 칸이 비어 있어 **정확한 수치를 확인할 수 없습니다.** 확인된 것은 중도상환수수료가  \n**“중도상환대출금액 × ( )% × (대출잔여일수÷대출기간)”** 방식으로 산정된다는 점뿐입니다. [4]",
+   "grade": "insufficient",
+   "retry_count": 2,
+   "trace": [
+    "preprocess",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "retry",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "retry",
+    "rewrite",
+    "selfquery",
+    "retrieve",
+    "grade",
+    "calc",
+    "answer"
+   ],
+   "notices": [
+    "이 답변은 AI가 검색된 문서를 근거로 생성했습니다. 최종 확인은 원문과 상담 창구를 통해 주세요.",
+    "질문에 값이 없어(amount, fee_rate_pct) 계산하지 않았습니다. 금액과 기간을 알려주시면 계산해 드립니다.",
+    "관련 조항은 찾았지만 질문에 답하기에는 근거가 부족합니다. 확인된 내용만 안내드립니다."
+   ],
+   "filters": {
+    "doc_type": "상품설명서",
+    "issuer": "하나은행",
+    "product": "가계대출",
+    "generation": null,
+    "effective_on": "2014-04-01",
+    "exclude_synthetic": true
+   },
+   "usage": {
+    "gpt-5.4-nano-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 14317,
+     "output_tokens": 562,
+     "input_token_details": {
+      "cache_read": 8448,
+      "audio": 0
+     },
+     "input_tokens": 13755
+    },
+    "gpt-5.4-mini-2026-03-17": {
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     },
+     "total_tokens": 7773,
+     "output_tokens": 196,
+     "input_token_details": {
+      "cache_read": 7168,
+      "audio": 0
+     },
+     "input_tokens": 7577
+    }
+   },
+   "chunk_ids": [
+    "hana_household_loan_2014#본문#1",
+    "hana_household_loan_2014#본문#5",
+    "hana_household_loan_2014#본문#4",
+    "hana_household_loan_2014#본문#3",
+    "hana_household_loan_2014#본문#10",
+    "hana_household_loan_2014#본문#6",
+    "hana_household_loan_2014#본문#9",
+    "hana_household_loan_2014#본문#7"
+   ],
+   "calc": {
+    "abstain_reason": "질문에 값이 없어(amount, fee_rate_pct) 계산하지 않았습니다. 금액과 기간을 알려주시면 계산해 드립니다."
+   },
+   "recall@1": 0.0,
+   "recall@3": 0.0,
+   "recall@5": 1.0,
+   "recall@10": 1.0
+  }
+ ]
+}
